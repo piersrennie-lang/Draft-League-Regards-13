@@ -6,7 +6,7 @@
   "gameweek": 14,
   "next_gameweek": 15,
   "gw_fully_over": false,
-  "fetched_at": "2026-12-05T12:39:37Z",
+  "fetched_at": "2026-12-05T13:39:38Z",
   "transaction_mode": "waivers",
   "scoring": "h"
  },
@@ -1034,7 +1034,7 @@
      "club": "CHE",
      "team_id": 6,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244851.png",
-     "points": 1
+     "points": 0
     },
     {
      "element": 67,
@@ -1052,7 +1052,7 @@
      "club": "LIV",
      "team_id": 14,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
-     "points": 1
+     "points": 2
     }
    ],
    "effective_xi_points": 2,
@@ -1061,22 +1061,13 @@
    "is_final": false,
    "xi": [
     {
-     "element": 154,
-     "name": "Palmer",
-     "pos": "MID",
-     "club": "CHE",
-     "team_id": 6,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244851.png",
-     "points": 1
-    },
-    {
      "element": 379,
      "name": "Isak",
      "pos": "FWD",
      "club": "LIV",
      "team_id": 14,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
-     "points": 1
+     "points": 2
     },
     {
      "element": 109,
@@ -1151,6 +1142,15 @@
      "points": 0
     },
     {
+     "element": 154,
+     "name": "Palmer",
+     "pos": "MID",
+     "club": "CHE",
+     "team_id": 6,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244851.png",
+     "points": 0
+    },
+    {
      "element": 67,
      "name": "Rayan",
      "pos": "MID",
@@ -1209,7 +1209,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p577016.png",
     "points": 1
    },
-   "blanks": 9,
+   "blanks": 10,
    "wasted": 1
   },
   "254549": {
@@ -1939,21 +1939,21 @@
    ],
    "bench": [
     {
-     "element": 580,
-     "name": "Araujo",
-     "pos": "DEF",
-     "club": "LIV",
-     "team_id": 14,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p445087.png",
-     "points": 1
-    },
-    {
      "element": 412,
      "name": "Lammens",
      "pos": "GKP",
      "club": "MUN",
      "team_id": 16,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p465247.png",
+     "points": 0
+    },
+    {
+     "element": 580,
+     "name": "Araujo",
+     "pos": "DEF",
+     "club": "LIV",
+     "team_id": 14,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p445087.png",
      "points": 0
     },
     {
@@ -1976,18 +1976,18 @@
     }
    ],
    "xi_points": 0,
-   "bench_points": 1,
+   "bench_points": 0,
    "best_bench": {
-    "element": 580,
-    "name": "Araujo",
-    "pos": "DEF",
-    "club": "LIV",
-    "team_id": 14,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p445087.png",
-    "points": 1
+    "element": 412,
+    "name": "Lammens",
+    "pos": "GKP",
+    "club": "MUN",
+    "team_id": 16,
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p465247.png",
+    "points": 0
    },
    "blanks": 11,
-   "wasted": 1
+   "wasted": 0
   },
   "259835": {
    "effective_xi": [
@@ -2722,7 +2722,7 @@
      "club": "CHE",
      "team_id": 6,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p247632.png",
-     "points": 1
+     "points": 6
     },
     {
      "element": 564,
@@ -2753,7 +2753,7 @@
     }
    ],
    "xi_points": 2,
-   "bench_points": 1,
+   "bench_points": 6,
    "best_bench": {
     "element": 156,
     "name": "Neto",
@@ -2761,13 +2761,40 @@
     "club": "CHE",
     "team_id": 6,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p247632.png",
-    "points": 1
+    "points": 6
    },
    "blanks": 9,
-   "wasted": 1
+   "wasted": 6
   }
  },
  "releases": [
+  {
+   "league_entry": 242301,
+   "manager": "Mattato Alcock",
+   "team": "AlcockXI",
+   "release": "Isak",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
+   "release_club": "LIV",
+   "release_points": 2,
+   "tie": [],
+   "next": "Verbruggen",
+   "next_points": 0,
+   "next_tie": [
+    "Verbruggen",
+    "Gvardiol",
+    "R\u00faben",
+    "White",
+    "Mukiele",
+    "Semenyo",
+    "Belloumi",
+    "Kluivert",
+    "Palmer",
+    "Rayan"
+   ],
+   "score": 2,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
   {
    "league_entry": 207565,
    "manager": "Piers Rennie",
@@ -2830,43 +2857,6 @@
    ],
    "score": 1,
    "cost_pct": 100.0,
-   "h2h": null
-  },
-  {
-   "league_entry": 242301,
-   "manager": "Mattato Alcock",
-   "team": "AlcockXI",
-   "release": "Palmer",
-   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244851.png",
-   "release_club": "CHE",
-   "release_points": 1,
-   "tie": [
-    {
-     "name": "Palmer",
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244851.png",
-     "club": "CHE"
-    },
-    {
-     "name": "Isak",
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
-     "club": "LIV"
-    }
-   ],
-   "next": "Verbruggen",
-   "next_points": 0,
-   "next_tie": [
-    "Verbruggen",
-    "Gvardiol",
-    "R\u00faben",
-    "White",
-    "Mukiele",
-    "Semenyo",
-    "Belloumi",
-    "Kluivert",
-    "Rayan"
-   ],
-   "score": 2,
-   "cost_pct": 50.0,
    "h2h": null
   },
   {
@@ -3010,43 +3000,6 @@
    "h2h": null
   },
   {
-   "league_entry": 242301,
-   "manager": "Mattato Alcock",
-   "team": "AlcockXI",
-   "release": "Palmer",
-   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244851.png",
-   "release_club": "CHE",
-   "release_points": 1,
-   "tie": [
-    {
-     "name": "Palmer",
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244851.png",
-     "club": "CHE"
-    },
-    {
-     "name": "Isak",
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
-     "club": "LIV"
-    }
-   ],
-   "next": "Verbruggen",
-   "next_points": 0,
-   "next_tie": [
-    "Verbruggen",
-    "Gvardiol",
-    "R\u00faben",
-    "White",
-    "Mukiele",
-    "Semenyo",
-    "Belloumi",
-    "Kluivert",
-    "Rayan"
-   ],
-   "score": 2,
-   "cost_pct": 50.0,
-   "h2h": null
-  },
-  {
    "league_entry": 259872,
    "manager": "Roscoe Hill",
    "team": "Mbeumo my Cunha",
@@ -3118,6 +3071,33 @@
    ],
    "score": 2,
    "cost_pct": 50.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 242301,
+   "manager": "Mattato Alcock",
+   "team": "AlcockXI",
+   "release": "Isak",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
+   "release_club": "LIV",
+   "release_points": 2,
+   "tie": [],
+   "next": "Verbruggen",
+   "next_points": 0,
+   "next_tie": [
+    "Verbruggen",
+    "Gvardiol",
+    "R\u00faben",
+    "White",
+    "Mukiele",
+    "Semenyo",
+    "Belloumi",
+    "Kluivert",
+    "Palmer",
+    "Rayan"
+   ],
+   "score": 2,
+   "cost_pct": 100.0,
    "h2h": null
   },
   {
@@ -4600,7 +4580,7 @@
      "club": "LIV",
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
      "pos": "MID",
-     "points": 1,
+     "points": 0,
      "team_id": 14,
      "guessed": false
     }
@@ -4714,7 +4694,7 @@
      "club": "CHE",
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p460028.png",
      "pos": "DEF",
-     "points": 1,
+     "points": 0,
      "team_id": 6,
      "guessed": true
     },
@@ -15861,7 +15841,7 @@
        "club": "LIV",
        "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
        "pos": "MID",
-       "points": 1,
+       "points": 0,
        "team_id": 14,
        "guessed": false
       }
@@ -24145,7 +24125,7 @@
        "pos": "DEF",
        "club": "CHE",
        "team_id": 6,
-       "points": 1
+       "points": 0
       },
       {
        "element": 202,
@@ -24220,7 +24200,7 @@
        "club": "CHE",
        "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p460028.png",
        "pos": "DEF",
-       "points": 1,
+       "points": 0,
        "team_id": 6,
        "guessed": true
       },
