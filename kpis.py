@@ -445,11 +445,13 @@ def detect_breaches(prev_releases, squads):
 
 def illegal_player_breaches(managers, players, load_fn, gw):
     """Every gameweek, season to date, where a manager breached the
-    Highest Scorer Rule by actually fielding -- not just keeping -- their
-    mandated release (detect_breaches' "Still in XI" status). Keyed by
-    (event, league_entry) -> the release's name, so build_standings can
-    forfeit that manager's win for the week automatically: fielding the
-    player they were told to drop costs the match, not just a fine.
+    Highest Scorer Rule by not releasing their mandated release at all --
+    whether they actually fielded it or just kept it on the bench instead
+    of transferring it out (detect_breaches' "Still in XI" and "On bench"
+    statuses). Keyed by (event, league_entry) -> {"release", "status"}, so
+    build_standings can forfeit that manager's win for the week
+    automatically: failing to release the player they were told to drop
+    costs the match, not just a fine, however they kept hold of them.
 
     detect_breaches only ever checks one gameweek's release mandate
     (data/derived/gw{n}_releases.json, already the final computed record
@@ -471,10 +473,9 @@ def illegal_player_breaches(managers, players, load_fn, gw):
         prev_releases = json.loads(prev_path.read_text())
         squads = build_squads(managers, g_squads_raw, g_live, players)
         for b in detect_breaches(prev_releases, squads):
-            if b["status"] == "Still in XI":
-                le = by_name.get(b["manager"])
-                if le is not None:
-                    out[(g, le)] = b["release"]
+            le = by_name.get(b["manager"])
+            if le is not None:
+                out[(g, le)] = {"release": b["release"], "status": b["status"]}
     return out
 
 
@@ -666,8 +667,14 @@ def match_result_override(m, h, a, hp, ap, managers, illegal_breaches):
     natural_winner = h if hp > ap else a if ap > hp else None
     if natural_winner is not None and (m["event"], natural_winner) in (illegal_breaches or {}):
         loser = a if natural_winner == h else h
-        note = (f"Win forfeited — {managers[natural_winner]['manager']} fielded "
-                f"{illegal_breaches[(m['event'], natural_winner)]}, their mandated release")
+        breach = illegal_breaches[(m["event"], natural_winner)]
+        manager_name = managers[natural_winner]["manager"]
+        if breach["status"] == "Still in XI":
+            note = (f"Win forfeited — {manager_name} fielded "
+                    f"{breach['release']}, their mandated release")
+        else:
+            note = (f"Win forfeited — {manager_name} kept {breach['release']}, "
+                    f"their mandated release, on the bench instead of transferring them out")
         return loser, note
     return None, None
 
@@ -703,10 +710,11 @@ def build_standings(details, managers, upto_gw, live_gw=None, live_squads=None,
     side a match's win/draw/loss -- and its 3 league points -- is credited
     to, without touching the "for"/"against" totals the raw score still
     feeds (so Classic standings, which ranks on those, is unaffected).
-    Fielding an illegal player (illegal_breaches, from
+    Failing to release a mandated player (illegal_breaches, from
     illegal_player_breaches()) forfeits a win the same way, automatically,
-    without needing a hand-written override -- an explicit override still
-    wins if one exists for the match, e.g. to carry a specific ruling note.
+    without needing a hand-written override -- whether they were fielded
+    or just left on the bench, an explicit override still wins if one
+    exists for the match, e.g. to carry a specific ruling note.
     """
     table = {le: {"w": 0, "d": 0, "l": 0, "for": 0, "against": 0, "played": 0}
              for le in managers}
