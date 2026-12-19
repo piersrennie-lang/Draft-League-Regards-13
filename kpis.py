@@ -462,14 +462,19 @@ def release_breach_history(managers, players, load_fn, gw):
     of Shame and illegal_player_breaches() can turn any week's list into
     an automatic forfeit), plus the release rows still unresolved as of
     gw's squads -- whoever still owes one of these going into gw + 1, on
-    top of whatever gw's own highest scorer mandates fresh.
+    top of whatever gw's own highest scorer mandates fresh. Each is
+    tagged with "required_before", the gameweek it was first mandated
+    for, so a carried-forward row can still say how overdue it is however
+    many gameweeks later it finally shows up.
     """
     outstanding = []
     by_week = {}
     for g in range(2, gw + 1):
         prev_path = DERIVED / f"gw{g - 1}_releases.json"
         if prev_path.exists():
-            outstanding.extend(json.loads(prev_path.read_text()))
+            for row in json.loads(prev_path.read_text()):
+                row = dict(row, required_before=g)
+                outstanding.append(row)
         if not outstanding:
             continue
         g_squads_raw = load_fn(f"squads_gw{g}")
@@ -1964,7 +1969,7 @@ def main():
     for row in outstanding_releases:
         key = (row["league_entry"], row["release"])
         if key not in already_listed:
-            display_releases.append(row)
+            display_releases.append(dict(row, overdue=True))
             already_listed.add(key)
     display_releases.sort(key=lambda r: -r["release_points"])
 
