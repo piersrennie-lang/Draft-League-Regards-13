@@ -65,5 +65,5 @@
 {%- endmacro %}
 
 {% macro release_cell(r) -%}
-{% if r.tie %}{% for p in r.tie %}<div class="transfer-player">{{ player_photo(p.photo, 'ph--player', p.club) }}<span>{{ p.name }}</span></div>{% if not loop.last %}<div class="tie-or">or</div>{% endif %}{% endfor %}{% else %}<div class="transfer-player">{{ player_photo(r.release_photo, 'ph--player', r.release_club) }}<span>{{ r.release }}</span></div>{% endif %}
+{% if r.tie %}{% for p in r.tie %}<div class="transfer-player">{{ player_photo(p.photo, 'ph--player', p.club) }}<span>{{ p.name }}</span></div>{% if not loop.last %}<div class="tie-or">or</div>{% endif %}{% endfor %}{% else %}<div class="transfer-player">{{ player_photo(r.release_photo, 'ph--player', r.release_club) }}<span>{{ r.release }}</span></div>{% endif %}{% if r.overdue %}<div class="flag" title="Still owed from the GW{{ r.required_before }} mandate -- on top of whatever's mandated fresh this week, not instead of it.">Overdue since GW{{ r.required_before }}</div>{% endif %}
 {%- endmacro %}
