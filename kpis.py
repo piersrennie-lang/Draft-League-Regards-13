@@ -443,38 +443,63 @@ def detect_breaches(prev_releases, squads):
     return out
 
 
-def illegal_player_breaches(managers, players, load_fn, gw):
-    """Every gameweek, season to date, where a manager breached the
-    Highest Scorer Rule by not releasing their mandated release at all --
-    whether they actually fielded it or just kept it on the bench instead
-    of transferring it out (detect_breaches' "Still in XI" and "On bench"
-    statuses). Keyed by (event, league_entry) -> {"release", "status"}, so
-    build_standings can forfeit that manager's win for the week
-    automatically: failing to release the player they were told to drop
-    costs the match, not just a fine, however they kept hold of them.
+def release_breach_history(managers, players, load_fn, gw):
+    """Every gameweek, season to date, where a manager was in breach of
+    the Highest Scorer Rule -- not just the mandate handed down the week
+    before, but every mandate still unsatisfied, carried forward week to
+    week until the specific player is actually released from the squad.
 
-    detect_breaches only ever checks one gameweek's release mandate
-    (data/derived/gw{n}_releases.json, already the final computed record
-    regardless of whether it came from squad picks or a manual fallback)
-    against the following gameweek's squads -- this reruns that same
-    check for every gameweek transition on record, same as the Wall of
-    Shame does one week at a time.
+    A manager who ignores one week's mandate doesn't get a clean slate
+    the moment a new one (or none) replaces it: the old obligation stacks
+    with any new one and keeps costing them, on the Wall of Shame and in
+    the standings, for as long as that player stays on their books --
+    whether fielded or just left on the bench (detect_breaches' "Still in
+    XI" and "On bench" statuses).
+
+    Returns {g: [breach, ...]} for every gameweek transition from 2 to gw
+    (same shape detect_breaches() has always returned), so the entry for
+    gw itself is the current Wall of Shame and illegal_player_breaches()
+    can turn any week's list into an automatic forfeit.
     """
-    by_name = {v["manager"]: le for le, v in managers.items()}
-    out = {}
+    outstanding = []
+    by_week = {}
     for g in range(2, gw + 1):
         prev_path = DERIVED / f"gw{g - 1}_releases.json"
-        if not prev_path.exists():
+        if prev_path.exists():
+            outstanding.extend(json.loads(prev_path.read_text()))
+        if not outstanding:
             continue
         g_squads_raw = load_fn(f"squads_gw{g}")
         g_live = load_fn(f"live_gw{g}")
         if not g_squads_raw or not g_live:
             continue
-        prev_releases = json.loads(prev_path.read_text())
         squads = build_squads(managers, g_squads_raw, g_live, players)
-        for b in detect_breaches(prev_releases, squads):
+        breaches = detect_breaches(outstanding, squads)
+        by_week[g] = breaches
+        still_owed = {(b["manager"], b["release"]) for b in breaches}
+        outstanding = [row for row in outstanding if (row["manager"], row["release"]) in still_owed]
+    return by_week
+
+
+def illegal_player_breaches(managers, history):
+    """Turns release_breach_history() into (event, league_entry) ->
+    {"release", "status"}, so build_standings can forfeit that manager's
+    win for the week automatically: failing to release the player they
+    were told to drop costs the match, not just a fine, however long
+    they've been carrying the obligation. Where a manager owes more than
+    one outstanding release in the same week, "Still in XI" wins over
+    "On bench" for the forfeit note -- either one already costs the
+    match, so the note names the more serious of the two.
+    """
+    by_name = {v["manager"]: le for le, v in managers.items()}
+    out = {}
+    for g, breaches in history.items():
+        for b in breaches:
             le = by_name.get(b["manager"])
-            if le is not None:
+            if le is None:
+                continue
+            existing = out.get((g, le))
+            if existing is None or (existing["status"] != "Still in XI" and b["status"] == "Still in XI"):
                 out[(g, le)] = {"release": b["release"], "status": b["status"]}
     return out
 
@@ -1912,7 +1937,8 @@ def main():
             }
 
     squads = build_squads(managers, squads_raw, live, players)
-    illegal_breaches = illegal_player_breaches(managers, players, load, gw)
+    release_history = release_breach_history(managers, players, load, gw)
+    illegal_breaches = illegal_player_breaches(managers, release_history)
     results = build_results(details, gw, managers, squads, live, illegal_breaches)
     schedule = build_schedule(bootstrap, live, gw)
     releases = build_releases(managers, squads, results_by_entry)
@@ -1920,9 +1946,6 @@ def main():
     if not releases:
         releases = manual_releases(gw, managers, results_by_entry, players)
         source = "manual" if releases else "none"
-
-    prev_path = DERIVED / f"gw{gw - 1}_releases.json"
-    prev_releases = json.loads(prev_path.read_text()) if prev_path.exists() else None
 
     totw_squads = build_squads(managers, totw_squads_raw, totw_live, players) if totw_squads_raw and totw_live else {}
     team_of_week = build_team_of_week(managers, totw_squads)
@@ -1989,7 +2012,7 @@ def main():
         "squads": {str(k): v for k, v in squads.items()},
         "releases": releases,
         "release_efficiency": sorted(releases, key=lambda r: r["cost_pct"]),
-        "breaches": detect_breaches(prev_releases, squads),
+        "breaches": release_history.get(gw, []),
         "standings": standings,
         "next_fixtures": build_next_fixtures(details, managers, gw),
         "transfers": {str(k): v for k, v in transfers_this_week.items()},
