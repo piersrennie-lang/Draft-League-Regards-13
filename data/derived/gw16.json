@@ -6,7 +6,7 @@
   "gameweek": 16,
   "next_gameweek": 17,
   "gw_fully_over": false,
-  "fetched_at": "2026-12-19T11:39:44Z",
+  "fetched_at": "2026-12-19T12:39:23Z",
   "transaction_mode": "waivers",
   "scoring": "h"
  },
@@ -99,13 +99,13 @@
    "away": 207565,
    "home_name": "Mark Stone",
    "away_name": "Piers Rennie",
-   "home_points": 0,
-   "away_points": 0,
-   "home_remaining": 11,
-   "away_remaining": 11,
-   "started": false,
+   "home_points": 1,
+   "away_points": 5,
+   "home_remaining": 10,
+   "away_remaining": 9,
+   "started": true,
    "finished": false,
-   "winner": null,
+   "winner": "away",
    "note": null
   },
   {
@@ -113,13 +113,13 @@
    "away": 259872,
    "home_name": "Stefano Babiolakis",
    "away_name": "Roscoe Hill",
-   "home_points": 0,
-   "away_points": 0,
-   "home_remaining": 11,
-   "away_remaining": 11,
-   "started": false,
+   "home_points": 1,
+   "away_points": 6,
+   "home_remaining": 10,
+   "away_remaining": 8,
+   "started": true,
    "finished": false,
-   "winner": null,
+   "winner": "away",
    "note": null
   },
   {
@@ -127,13 +127,13 @@
    "away": 259835,
    "home_name": "Nic Rubin",
    "away_name": "Michael Lavarack",
-   "home_points": 0,
+   "home_points": 1,
    "away_points": 0,
-   "home_remaining": 11,
+   "home_remaining": 9,
    "away_remaining": 11,
-   "started": false,
+   "started": true,
    "finished": false,
-   "winner": null,
+   "winner": "home",
    "note": null
   },
   {
@@ -142,12 +142,12 @@
    "home_name": "Mattato Alcock",
    "away_name": "Matthew Lees",
    "home_points": 0,
-   "away_points": 0,
+   "away_points": 1,
    "home_remaining": 11,
-   "away_remaining": 11,
-   "started": false,
+   "away_remaining": 10,
+   "started": true,
    "finished": false,
-   "winner": null,
+   "winner": "away",
    "note": null
   },
   {
@@ -155,11 +155,11 @@
    "away": 254700,
    "home_name": "Brad Hill",
    "away_name": "Matthew Xenakis",
-   "home_points": 0,
-   "away_points": 0,
-   "home_remaining": 11,
-   "away_remaining": 11,
-   "started": false,
+   "home_points": 1,
+   "away_points": 1,
+   "home_remaining": 10,
+   "away_remaining": 10,
+   "started": true,
    "finished": false,
    "winner": null,
    "note": null
@@ -212,7 +212,7 @@
      "club": "NEW",
      "team_id": 17,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p465642.png",
-     "points": 0
+     "points": 1
     },
     {
      "element": 469,
@@ -275,14 +275,32 @@
      "club": "BRE",
      "team_id": 4,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p502500.png",
-     "points": 0
+     "points": 4
     }
    ],
-   "effective_xi_points": 0,
+   "effective_xi_points": 5,
    "autosubs": [],
    "unresolved_players": [],
    "is_final": false,
    "xi": [
+    {
+     "element": 106,
+     "name": "Thiago",
+     "pos": "FWD",
+     "club": "BRE",
+     "team_id": 4,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p502500.png",
+     "points": 4
+    },
+    {
+     "element": 445,
+     "name": "Thiaw",
+     "pos": "DEF",
+     "club": "NEW",
+     "team_id": 17,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p465642.png",
+     "points": 1
+    },
     {
      "element": 597,
      "name": "Suzuki",
@@ -311,15 +329,6 @@
      "points": 0
     },
     {
-     "element": 445,
-     "name": "Thiaw",
-     "pos": "DEF",
-     "club": "NEW",
-     "team_id": 17,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p465642.png",
-     "points": 0
-    },
-    {
      "element": 469,
      "name": "N.Williams",
      "pos": "DEF",
@@ -371,15 +380,6 @@
      "club": "TOT",
      "team_id": 19,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p438234.png",
-     "points": 0
-    },
-    {
-     "element": 106,
-     "name": "Thiago",
-     "pos": "FWD",
-     "club": "BRE",
-     "team_id": 4,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p502500.png",
      "points": 0
     }
    ],
@@ -421,7 +421,7 @@
      "points": 0
     }
    ],
-   "xi_points": 0,
+   "xi_points": 5,
    "bench_points": 0,
    "best_bench": {
     "element": 110,
@@ -432,7 +432,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p472739.png",
     "points": 0
    },
-   "blanks": 11,
+   "blanks": 9,
    "wasted": 0
   },
   "208632": {
@@ -471,7 +471,7 @@
      "club": "BRE",
      "team_id": 4,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p607464.png",
-     "points": 0
+     "points": 1
     },
     {
      "element": 330,
@@ -537,11 +537,20 @@
      "points": 0
     }
    ],
-   "effective_xi_points": 0,
+   "effective_xi_points": 1,
    "autosubs": [],
    "unresolved_players": [],
    "is_final": false,
    "xi": [
+    {
+     "element": 88,
+     "name": "Kayode",
+     "pos": "DEF",
+     "club": "BRE",
+     "team_id": 4,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p607464.png",
+     "points": 1
+    },
     {
      "element": 1,
      "name": "Raya",
@@ -567,15 +576,6 @@
      "club": "EVE",
      "team_id": 9,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p224967.png",
-     "points": 0
-    },
-    {
-     "element": 88,
-     "name": "Kayode",
-     "pos": "DEF",
-     "club": "BRE",
-     "team_id": 4,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p607464.png",
      "points": 0
     },
     {
@@ -680,7 +680,7 @@
      "points": 0
     }
    ],
-   "xi_points": 0,
+   "xi_points": 1,
    "bench_points": 0,
    "best_bench": {
     "element": 571,
@@ -691,7 +691,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p473284.png",
     "points": 0
    },
-   "blanks": 11,
+   "blanks": 10,
    "wasted": 0
   },
   "209435": {
@@ -775,7 +775,7 @@
      "club": "BRE",
      "team_id": 4,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444180.png",
-     "points": 0
+     "points": 1
     },
     {
      "element": 194,
@@ -796,11 +796,20 @@
      "points": 0
     }
    ],
-   "effective_xi_points": 0,
+   "effective_xi_points": 1,
    "autosubs": [],
    "unresolved_players": [],
    "is_final": false,
    "xi": [
+    {
+     "element": 105,
+     "name": "Anthony",
+     "pos": "MID",
+     "club": "BRE",
+     "team_id": 4,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444180.png",
+     "points": 1
+    },
     {
      "element": 28,
      "name": "Martinez",
@@ -874,15 +883,6 @@
      "points": 0
     },
     {
-     "element": 105,
-     "name": "Anthony",
-     "pos": "MID",
-     "club": "BRE",
-     "team_id": 4,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444180.png",
-     "points": 0
-    },
-    {
      "element": 194,
      "name": "Thomas-Asante",
      "pos": "FWD",
@@ -909,16 +909,7 @@
      "club": "NEW",
      "team_id": 17,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p470551.png",
-     "points": 0
-    },
-    {
-     "element": 499,
-     "name": "Pedro Porro",
-     "pos": "DEF",
-     "club": "TOT",
-     "team_id": 19,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p441164.png",
-     "points": 0
+     "points": 1
     },
     {
      "element": 87,
@@ -927,6 +918,15 @@
      "club": "BRE",
      "team_id": 4,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p191866.png",
+     "points": 1
+    },
+    {
+     "element": 499,
+     "name": "Pedro Porro",
+     "pos": "DEF",
+     "club": "TOT",
+     "team_id": 19,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p441164.png",
      "points": 0
     },
     {
@@ -939,8 +939,8 @@
      "points": 0
     }
    ],
-   "xi_points": 0,
-   "bench_points": 0,
+   "xi_points": 1,
+   "bench_points": 2,
    "best_bench": {
     "element": 566,
     "name": "Horn\u00ed\u010dek",
@@ -948,10 +948,10 @@
     "club": "NEW",
     "team_id": 17,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p470551.png",
-    "points": 0
+    "points": 1
    },
-   "blanks": 11,
-   "wasted": 0
+   "blanks": 10,
+   "wasted": 2
   },
   "242301": {
    "effective_xi": [
@@ -1311,14 +1311,23 @@
      "club": "NEW",
      "team_id": 17,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p613221.png",
-     "points": 0
+     "points": 1
     }
    ],
-   "effective_xi_points": 0,
+   "effective_xi_points": 1,
    "autosubs": [],
    "unresolved_players": [],
    "is_final": false,
    "xi": [
+    {
+     "element": 649,
+     "name": "Fernandez-Pardo",
+     "pos": "FWD",
+     "club": "NEW",
+     "team_id": 17,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p613221.png",
+     "points": 1
+    },
     {
      "element": 385,
      "name": "Trafford",
@@ -1408,15 +1417,6 @@
      "team_id": 9,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p215413.png",
      "points": 0
-    },
-    {
-     "element": 649,
-     "name": "Fernandez-Pardo",
-     "pos": "FWD",
-     "club": "NEW",
-     "team_id": 17,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p613221.png",
-     "points": 0
     }
    ],
    "bench": [
@@ -1457,7 +1457,7 @@
      "points": 0
     }
    ],
-   "xi_points": 0,
+   "xi_points": 1,
    "bench_points": 0,
    "best_bench": {
     "element": 350,
@@ -1468,7 +1468,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p116535.png",
     "points": 0
    },
-   "blanks": 11,
+   "blanks": 10,
    "wasted": 0
   },
   "254700": {
@@ -1534,7 +1534,7 @@
      "club": "NEW",
      "team_id": 17,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p201666.png",
-     "points": 0
+     "points": 1
     },
     {
      "element": 512,
@@ -1573,11 +1573,20 @@
      "points": 0
     }
    ],
-   "effective_xi_points": 0,
+   "effective_xi_points": 1,
    "autosubs": [],
    "unresolved_players": [],
    "is_final": false,
    "xi": [
+    {
+     "element": 453,
+     "name": "Barnes",
+     "pos": "MID",
+     "club": "NEW",
+     "team_id": 17,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p201666.png",
+     "points": 1
+    },
     {
      "element": 226,
      "name": "Pickford",
@@ -1630,15 +1639,6 @@
      "club": "LIV",
      "team_id": 14,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p551499.png",
-     "points": 0
-    },
-    {
-     "element": 453,
-     "name": "Barnes",
-     "pos": "MID",
-     "club": "NEW",
-     "team_id": 17,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p201666.png",
      "points": 0
     },
     {
@@ -1716,7 +1716,7 @@
      "points": 0
     }
    ],
-   "xi_points": 0,
+   "xi_points": 1,
    "bench_points": 0,
    "best_bench": {
     "element": 199,
@@ -1727,7 +1727,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p121709.png",
     "points": 0
    },
-   "blanks": 11,
+   "blanks": 10,
    "wasted": 0
   },
   "255427": {
@@ -1802,7 +1802,7 @@
      "club": "BRE",
      "team_id": 4,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p513545.png",
-     "points": 0
+     "points": 1
     },
     {
      "element": 165,
@@ -1832,11 +1832,20 @@
      "points": 0
     }
    ],
-   "effective_xi_points": 0,
+   "effective_xi_points": 1,
    "autosubs": [],
    "unresolved_players": [],
    "is_final": false,
    "xi": [
+    {
+     "element": 556,
+     "name": "M.Sangar\u00e9",
+     "pos": "MID",
+     "club": "BRE",
+     "team_id": 4,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p513545.png",
+     "points": 1
+    },
     {
      "element": 57,
      "name": "Petrovi\u0107",
@@ -1898,15 +1907,6 @@
      "club": "MCI",
      "team_id": 15,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p248875.png",
-     "points": 0
-    },
-    {
-     "element": 556,
-     "name": "M.Sangar\u00e9",
-     "pos": "MID",
-     "club": "BRE",
-     "team_id": 4,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p513545.png",
      "points": 0
     },
     {
@@ -1975,7 +1975,7 @@
      "points": 0
     }
    ],
-   "xi_points": 0,
+   "xi_points": 1,
    "bench_points": 0,
    "best_bench": {
     "element": 412,
@@ -1986,7 +1986,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p465247.png",
     "points": 0
    },
-   "blanks": 11,
+   "blanks": 10,
    "wasted": 0
   },
   "259835": {
@@ -2320,7 +2320,7 @@
      "club": "BRE",
      "team_id": 4,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p533463.png",
-     "points": 0
+     "points": 6
     },
     {
      "element": 210,
@@ -2350,11 +2350,20 @@
      "points": 0
     }
    ],
-   "effective_xi_points": 0,
+   "effective_xi_points": 6,
    "autosubs": [],
    "unresolved_players": [],
    "is_final": false,
    "xi": [
+    {
+     "element": 95,
+     "name": "O.Dango",
+     "pos": "MID",
+     "club": "BRE",
+     "team_id": 4,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p533463.png",
+     "points": 6
+    },
     {
      "element": 250,
      "name": "Leno",
@@ -2419,15 +2428,6 @@
      "points": 0
     },
     {
-     "element": 95,
-     "name": "O.Dango",
-     "pos": "MID",
-     "club": "BRE",
-     "team_id": 4,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p533463.png",
-     "points": 0
-    },
-    {
      "element": 210,
      "name": "Wharton",
      "pos": "MID",
@@ -2457,6 +2457,15 @@
    ],
    "bench": [
     {
+     "element": 98,
+     "name": "Janelt",
+     "pos": "MID",
+     "club": "BRE",
+     "team_id": 4,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p204580.png",
+     "points": 1
+    },
+    {
      "element": 564,
      "name": "Scherpen",
      "pos": "GKP",
@@ -2475,15 +2484,6 @@
      "points": 0
     },
     {
-     "element": 98,
-     "name": "Janelt",
-     "pos": "MID",
-     "club": "BRE",
-     "team_id": 4,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p204580.png",
-     "points": 0
-    },
-    {
      "element": 439,
      "name": "\u0160e\u0161ko",
      "pos": "FWD",
@@ -2493,19 +2493,19 @@
      "points": 0
     }
    ],
-   "xi_points": 0,
-   "bench_points": 0,
+   "xi_points": 6,
+   "bench_points": 1,
    "best_bench": {
-    "element": 564,
-    "name": "Scherpen",
-    "pos": "GKP",
-    "club": "IPS",
-    "team_id": 12,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p240514.png",
-    "points": 0
+    "element": 98,
+    "name": "Janelt",
+    "pos": "MID",
+    "club": "BRE",
+    "team_id": 4,
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p204580.png",
+    "points": 1
    },
-   "blanks": 11,
-   "wasted": 0
+   "blanks": 10,
+   "wasted": 1
   },
   "260926": {
    "effective_xi": [
@@ -2552,7 +2552,7 @@
      "club": "BRE",
      "team_id": 4,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444765.png",
-     "points": 0
+     "points": 1
     },
     {
      "element": 632,
@@ -2609,11 +2609,20 @@
      "points": 0
     }
    ],
-   "effective_xi_points": 0,
+   "effective_xi_points": 1,
    "autosubs": [],
    "unresolved_players": [],
    "is_final": false,
    "xi": [
+    {
+     "element": 85,
+     "name": "Van den Berg",
+     "pos": "DEF",
+     "club": "BRE",
+     "team_id": 4,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444765.png",
+     "points": 1
+    },
     {
      "element": 467,
      "name": "Sels",
@@ -2648,15 +2657,6 @@
      "club": "BHA",
      "team_id": 5,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p467779.png",
-     "points": 0
-    },
-    {
-     "element": 85,
-     "name": "Van den Berg",
-     "pos": "DEF",
-     "club": "BRE",
-     "team_id": 4,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444765.png",
      "points": 0
     },
     {
@@ -2752,7 +2752,7 @@
      "points": 0
     }
    ],
-   "xi_points": 0,
+   "xi_points": 1,
    "bench_points": 0,
    "best_bench": {
     "element": 300,
@@ -2763,26 +2763,438 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p108813.png",
     "points": 0
    },
-   "blanks": 11,
+   "blanks": 10,
    "wasted": 0
   }
  },
- "releases": [],
- "release_efficiency": [],
+ "releases": [
+  {
+   "league_entry": 259872,
+   "manager": "Roscoe Hill",
+   "team": "Mbeumo my Cunha",
+   "release": "O.Dango",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p533463.png",
+   "release_club": "BRE",
+   "release_points": 6,
+   "tie": [],
+   "next": "Leno",
+   "next_points": 0,
+   "next_tie": [
+    "Leno",
+    "Jacquet",
+    "De Cuyper",
+    "Egan",
+    "Silva",
+    "Robinson",
+    "Wirtz",
+    "Wharton",
+    "Willock",
+    "Wissa"
+   ],
+   "score": 6,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 207565,
+   "manager": "Piers Rennie",
+   "team": "Mendls Macaroons",
+   "release": "Thiago",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p502500.png",
+   "release_club": "BRE",
+   "release_points": 4,
+   "tie": [],
+   "next": "Thiaw",
+   "next_points": 1,
+   "next_tie": [],
+   "score": 5,
+   "cost_pct": 80.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 208632,
+   "manager": "Stefano Babiolakis",
+   "team": "Iraola Coaster",
+   "release": "Kayode",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p607464.png",
+   "release_club": "BRE",
+   "release_points": 1,
+   "tie": [],
+   "next": "Raya",
+   "next_points": 0,
+   "next_tie": [
+    "Raya",
+    "Branthwaite",
+    "Mykolenko",
+    "Bogle",
+    "Boscagli",
+    "Ampadu",
+    "Slater",
+    "Gakpo",
+    "Rice",
+    "Havertz"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 209435,
+   "manager": "Nic Rubin",
+   "team": "25/26 Champion",
+   "release": "Anthony",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444180.png",
+   "release_club": "BRE",
+   "release_points": 1,
+   "tie": [],
+   "next": "Martinez",
+   "next_points": 0,
+   "next_tie": [
+    "Martinez",
+    "Truffert",
+    "Saliba",
+    "Elvedi",
+    "Maddison",
+    "Szoboszlai",
+    "Tavernier",
+    "Hinshelwood",
+    "Thomas-Asante",
+    "Osula"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 254549,
+   "manager": "Brad Hill",
+   "team": "MAGA ERA",
+   "release": "Fernandez-Pardo",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p613221.png",
+   "release_club": "NEW",
+   "release_points": 1,
+   "tie": [],
+   "next": "Trafford",
+   "next_points": 0,
+   "next_tie": [
+    "Trafford",
+    "Van Hecke",
+    "Muharemovi\u0107",
+    "Calafiori",
+    "Hill",
+    "Yeremy",
+    "Enzo",
+    "B.Fernandes",
+    "Gomez",
+    "Dewsbury-Hall"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 254700,
+   "manager": "Matthew Xenakis",
+   "team": "Doos",
+   "release": "Barnes",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p201666.png",
+   "release_club": "NEW",
+   "release_points": 1,
+   "tie": [],
+   "next": "Pickford",
+   "next_points": 0,
+   "next_tie": [
+    "Pickford",
+    "Colwill",
+    "O'Reilly",
+    "Gu\u00e9hi",
+    "Gabriel",
+    "Munoz",
+    "Kudus",
+    "Kostoulas",
+    "Evanilson",
+    "Haaland"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 255427,
+   "manager": "Matthew Lees",
+   "team": "Go Fly a Kuyt",
+   "release": "M.Sangar\u00e9",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p513545.png",
+   "release_club": "BRE",
+   "release_points": 1,
+   "tie": [],
+   "next": "Petrovi\u0107",
+   "next_points": 0,
+   "next_tie": [
+    "Petrovi\u0107",
+    "Khusanov",
+    "Reinildo",
+    "Smith",
+    "F.Kad\u0131o\u011flu",
+    "Anderson",
+    "Doku",
+    "Jo\u00e3o Pedro",
+    "Brobbey",
+    "Solanke"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 260926,
+   "manager": "Mark Stone",
+   "team": "CHANGE NAME",
+   "release": "Van den Berg",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444765.png",
+   "release_club": "BRE",
+   "release_points": 1,
+   "tie": [],
+   "next": "Sels",
+   "next_points": 0,
+   "next_tie": [
+    "Sels",
+    "Kerkez",
+    "J.Timber",
+    "Wieffer",
+    "Andr\u00e9s",
+    "Eze",
+    "Barcola",
+    "Neto",
+    "Muniz",
+    "Mateta"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  }
+ ],
+ "release_efficiency": [
+  {
+   "league_entry": 207565,
+   "manager": "Piers Rennie",
+   "team": "Mendls Macaroons",
+   "release": "Thiago",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p502500.png",
+   "release_club": "BRE",
+   "release_points": 4,
+   "tie": [],
+   "next": "Thiaw",
+   "next_points": 1,
+   "next_tie": [],
+   "score": 5,
+   "cost_pct": 80.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 259872,
+   "manager": "Roscoe Hill",
+   "team": "Mbeumo my Cunha",
+   "release": "O.Dango",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p533463.png",
+   "release_club": "BRE",
+   "release_points": 6,
+   "tie": [],
+   "next": "Leno",
+   "next_points": 0,
+   "next_tie": [
+    "Leno",
+    "Jacquet",
+    "De Cuyper",
+    "Egan",
+    "Silva",
+    "Robinson",
+    "Wirtz",
+    "Wharton",
+    "Willock",
+    "Wissa"
+   ],
+   "score": 6,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 208632,
+   "manager": "Stefano Babiolakis",
+   "team": "Iraola Coaster",
+   "release": "Kayode",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p607464.png",
+   "release_club": "BRE",
+   "release_points": 1,
+   "tie": [],
+   "next": "Raya",
+   "next_points": 0,
+   "next_tie": [
+    "Raya",
+    "Branthwaite",
+    "Mykolenko",
+    "Bogle",
+    "Boscagli",
+    "Ampadu",
+    "Slater",
+    "Gakpo",
+    "Rice",
+    "Havertz"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 209435,
+   "manager": "Nic Rubin",
+   "team": "25/26 Champion",
+   "release": "Anthony",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444180.png",
+   "release_club": "BRE",
+   "release_points": 1,
+   "tie": [],
+   "next": "Martinez",
+   "next_points": 0,
+   "next_tie": [
+    "Martinez",
+    "Truffert",
+    "Saliba",
+    "Elvedi",
+    "Maddison",
+    "Szoboszlai",
+    "Tavernier",
+    "Hinshelwood",
+    "Thomas-Asante",
+    "Osula"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 254549,
+   "manager": "Brad Hill",
+   "team": "MAGA ERA",
+   "release": "Fernandez-Pardo",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p613221.png",
+   "release_club": "NEW",
+   "release_points": 1,
+   "tie": [],
+   "next": "Trafford",
+   "next_points": 0,
+   "next_tie": [
+    "Trafford",
+    "Van Hecke",
+    "Muharemovi\u0107",
+    "Calafiori",
+    "Hill",
+    "Yeremy",
+    "Enzo",
+    "B.Fernandes",
+    "Gomez",
+    "Dewsbury-Hall"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 254700,
+   "manager": "Matthew Xenakis",
+   "team": "Doos",
+   "release": "Barnes",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p201666.png",
+   "release_club": "NEW",
+   "release_points": 1,
+   "tie": [],
+   "next": "Pickford",
+   "next_points": 0,
+   "next_tie": [
+    "Pickford",
+    "Colwill",
+    "O'Reilly",
+    "Gu\u00e9hi",
+    "Gabriel",
+    "Munoz",
+    "Kudus",
+    "Kostoulas",
+    "Evanilson",
+    "Haaland"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 255427,
+   "manager": "Matthew Lees",
+   "team": "Go Fly a Kuyt",
+   "release": "M.Sangar\u00e9",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p513545.png",
+   "release_club": "BRE",
+   "release_points": 1,
+   "tie": [],
+   "next": "Petrovi\u0107",
+   "next_points": 0,
+   "next_tie": [
+    "Petrovi\u0107",
+    "Khusanov",
+    "Reinildo",
+    "Smith",
+    "F.Kad\u0131o\u011flu",
+    "Anderson",
+    "Doku",
+    "Jo\u00e3o Pedro",
+    "Brobbey",
+    "Solanke"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  },
+  {
+   "league_entry": 260926,
+   "manager": "Mark Stone",
+   "team": "CHANGE NAME",
+   "release": "Van den Berg",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444765.png",
+   "release_club": "BRE",
+   "release_points": 1,
+   "tie": [],
+   "next": "Sels",
+   "next_points": 0,
+   "next_tie": [
+    "Sels",
+    "Kerkez",
+    "J.Timber",
+    "Wieffer",
+    "Andr\u00e9s",
+    "Eze",
+    "Barcola",
+    "Neto",
+    "Muniz",
+    "Mateta"
+   ],
+   "score": 1,
+   "cost_pct": 100.0,
+   "h2h": null
+  }
+ ],
  "breaches": [],
  "standings": [
   {
    "league_entry": 209435,
    "manager": "Nic Rubin",
    "team": "25/26 Champion",
-   "w": 11,
+   "w": 12,
    "d": 0,
    "l": 4,
-   "for": 648,
+   "for": 649,
    "against": 612,
-   "played": 15,
-   "points": 33,
-   "diff": 36,
+   "played": 16,
+   "points": 36,
+   "diff": 37,
    "history": [
     {
      "event": 1,
@@ -2889,148 +3301,31 @@
      "against": 65,
      "opp": 254549,
      "result": "L"
+    },
+    {
+     "event": 16,
+     "pts": 1,
+     "against": 0,
+     "opp": 259835,
+     "result": "W"
     }
    ],
-   "live": false,
+   "live": true,
    "pos": 1,
-   "move": 0
-  },
-  {
-   "league_entry": 260926,
-   "manager": "Mark Stone",
-   "team": "CHANGE NAME",
-   "w": 10,
-   "d": 0,
-   "l": 5,
-   "for": 627,
-   "against": 588,
-   "played": 15,
-   "points": 30,
-   "diff": 39,
-   "history": [
-    {
-     "event": 1,
-     "pts": 39,
-     "against": 34,
-     "opp": 242301,
-     "result": "W"
-    },
-    {
-     "event": 2,
-     "pts": 33,
-     "against": 21,
-     "opp": 209435,
-     "result": "W"
-    },
-    {
-     "event": 3,
-     "pts": 51,
-     "against": 33,
-     "opp": 254700,
-     "result": "W"
-    },
-    {
-     "event": 4,
-     "pts": 51,
-     "against": 42,
-     "opp": 254549,
-     "result": "W"
-    },
-    {
-     "event": 5,
-     "pts": 50,
-     "against": 40,
-     "opp": 259835,
-     "result": "W"
-    },
-    {
-     "event": 6,
-     "pts": 30,
-     "against": 33,
-     "opp": 255427,
-     "result": "L"
-    },
-    {
-     "event": 7,
-     "pts": 51,
-     "against": 31,
-     "opp": 207565,
-     "result": "W"
-    },
-    {
-     "event": 8,
-     "pts": 48,
-     "against": 42,
-     "opp": 259872,
-     "result": "W"
-    },
-    {
-     "event": 9,
-     "pts": 45,
-     "against": 53,
-     "opp": 208632,
-     "result": "L"
-    },
-    {
-     "event": 10,
-     "pts": 41,
-     "against": 34,
-     "opp": 242301,
-     "result": "W"
-    },
-    {
-     "event": 11,
-     "pts": 40,
-     "against": 61,
-     "opp": 209435,
-     "result": "L"
-    },
-    {
-     "event": 12,
-     "pts": 51,
-     "against": 41,
-     "opp": 254700,
-     "result": "W"
-    },
-    {
-     "event": 13,
-     "pts": 39,
-     "against": 30,
-     "opp": 254549,
-     "result": "W"
-    },
-    {
-     "event": 14,
-     "pts": 20,
-     "against": 56,
-     "opp": 259835,
-     "result": "L"
-    },
-    {
-     "event": 15,
-     "pts": 38,
-     "against": 37,
-     "opp": 255427,
-     "result": "L",
-     "note": "Win forfeited \u2014 Mark Stone kept Sels, their mandated release, on the bench instead of transferring them out"
-    }
-   ],
-   "live": false,
-   "pos": 2,
    "move": 0
   },
   {
    "league_entry": 255427,
    "manager": "Matthew Lees",
    "team": "Go Fly a Kuyt",
-   "w": 9,
+   "w": 10,
    "d": 0,
    "l": 6,
-   "for": 639,
+   "for": 640,
    "against": 570,
-   "played": 15,
-   "points": 27,
-   "diff": 69,
+   "played": 16,
+   "points": 30,
+   "diff": 70,
    "history": [
     {
      "event": 1,
@@ -3137,147 +3432,162 @@
      "opp": 260926,
      "result": "W",
      "note": "Win forfeited \u2014 Mark Stone kept Sels, their mandated release, on the bench instead of transferring them out"
+    },
+    {
+     "event": 16,
+     "pts": 1,
+     "against": 0,
+     "opp": 242301,
+     "result": "W"
     }
    ],
-   "live": false,
-   "pos": 3,
-   "move": 0
+   "live": true,
+   "pos": 2,
+   "move": 1
   },
   {
-   "league_entry": 242301,
-   "manager": "Mattato Alcock",
-   "team": "AlcockXI",
-   "w": 9,
+   "league_entry": 260926,
+   "manager": "Mark Stone",
+   "team": "CHANGE NAME",
+   "w": 10,
    "d": 0,
    "l": 6,
-   "for": 626,
-   "against": 590,
-   "played": 15,
-   "points": 27,
-   "diff": 36,
+   "for": 628,
+   "against": 593,
+   "played": 16,
+   "points": 30,
+   "diff": 35,
    "history": [
     {
      "event": 1,
-     "pts": 34,
-     "against": 39,
-     "opp": 260926,
-     "result": "L"
-    },
-    {
-     "event": 2,
-     "pts": 36,
-     "against": 44,
-     "opp": 259872,
-     "result": "L"
-    },
-    {
-     "event": 3,
-     "pts": 40,
-     "against": 46,
-     "opp": 209435,
-     "result": "L"
-    },
-    {
-     "event": 4,
-     "pts": 50,
-     "against": 35,
-     "opp": 208632,
+     "pts": 39,
+     "against": 34,
+     "opp": 242301,
      "result": "W"
     },
     {
-     "event": 5,
-     "pts": 45,
-     "against": 32,
+     "event": 2,
+     "pts": 33,
+     "against": 21,
+     "opp": 209435,
+     "result": "W"
+    },
+    {
+     "event": 3,
+     "pts": 51,
+     "against": 33,
+     "opp": 254700,
+     "result": "W"
+    },
+    {
+     "event": 4,
+     "pts": 51,
+     "against": 42,
      "opp": 254549,
      "result": "W"
     },
     {
+     "event": 5,
+     "pts": 50,
+     "against": 40,
+     "opp": 259835,
+     "result": "W"
+    },
+    {
      "event": 6,
-     "pts": 53,
-     "against": 32,
+     "pts": 30,
+     "against": 33,
+     "opp": 255427,
+     "result": "L"
+    },
+    {
+     "event": 7,
+     "pts": 51,
+     "against": 31,
      "opp": 207565,
      "result": "W"
     },
     {
-     "event": 7,
-     "pts": 54,
-     "against": 42,
-     "opp": 255427,
-     "result": "W"
-    },
-    {
      "event": 8,
-     "pts": 43,
-     "against": 38,
-     "opp": 254700,
+     "pts": 48,
+     "against": 42,
+     "opp": 259872,
      "result": "W"
     },
     {
      "event": 9,
      "pts": 45,
-     "against": 35,
-     "opp": 259835,
-     "result": "W"
-    },
-    {
-     "event": 10,
-     "pts": 34,
-     "against": 41,
-     "opp": 260926,
+     "against": 53,
+     "opp": 208632,
      "result": "L"
     },
     {
-     "event": 11,
-     "pts": 43,
-     "against": 31,
-     "opp": 259872,
+     "event": 10,
+     "pts": 41,
+     "against": 34,
+     "opp": 242301,
      "result": "W"
     },
     {
-     "event": 12,
-     "pts": 32,
-     "against": 52,
+     "event": 11,
+     "pts": 40,
+     "against": 61,
      "opp": 209435,
      "result": "L"
     },
     {
-     "event": 13,
-     "pts": 45,
-     "against": 30,
-     "opp": 208632,
+     "event": 12,
+     "pts": 51,
+     "against": 41,
+     "opp": 254700,
      "result": "W"
     },
     {
-     "event": 14,
-     "pts": 44,
-     "against": 43,
+     "event": 13,
+     "pts": 39,
+     "against": 30,
      "opp": 254549,
      "result": "W"
     },
     {
+     "event": 14,
+     "pts": 20,
+     "against": 56,
+     "opp": 259835,
+     "result": "L"
+    },
+    {
      "event": 15,
-     "pts": 28,
-     "against": 50,
+     "pts": 38,
+     "against": 37,
+     "opp": 255427,
+     "result": "L",
+     "note": "Win forfeited \u2014 Mark Stone kept Sels, their mandated release, on the bench instead of transferring them out"
+    },
+    {
+     "event": 16,
+     "pts": 1,
+     "against": 5,
      "opp": 207565,
      "result": "L"
     }
    ],
-   "live": false,
-   "pos": 4,
-   "move": 0
+   "live": true,
+   "pos": 3,
+   "move": -1
   },
   {
    "league_entry": 207565,
    "manager": "Piers Rennie",
    "team": "Mendls Macaroons",
-   "w": 8,
+   "w": 9,
    "d": 1,
    "l": 6,
-   "for": 581,
-   "against": 575,
-   "played": 15,
-   "points": 25,
-   "diff": 6,
+   "for": 586,
+   "against": 576,
+   "played": 16,
+   "points": 28,
+   "diff": 10,
    "history": [
     {
      "event": 1,
@@ -3383,23 +3693,160 @@
      "against": 28,
      "opp": 242301,
      "result": "W"
+    },
+    {
+     "event": 16,
+     "pts": 5,
+     "against": 1,
+     "opp": 260926,
+     "result": "W"
     }
    ],
-   "live": false,
+   "live": true,
+   "pos": 4,
+   "move": 1
+  },
+  {
+   "league_entry": 242301,
+   "manager": "Mattato Alcock",
+   "team": "AlcockXI",
+   "w": 9,
+   "d": 0,
+   "l": 7,
+   "for": 626,
+   "against": 591,
+   "played": 16,
+   "points": 27,
+   "diff": 35,
+   "history": [
+    {
+     "event": 1,
+     "pts": 34,
+     "against": 39,
+     "opp": 260926,
+     "result": "L"
+    },
+    {
+     "event": 2,
+     "pts": 36,
+     "against": 44,
+     "opp": 259872,
+     "result": "L"
+    },
+    {
+     "event": 3,
+     "pts": 40,
+     "against": 46,
+     "opp": 209435,
+     "result": "L"
+    },
+    {
+     "event": 4,
+     "pts": 50,
+     "against": 35,
+     "opp": 208632,
+     "result": "W"
+    },
+    {
+     "event": 5,
+     "pts": 45,
+     "against": 32,
+     "opp": 254549,
+     "result": "W"
+    },
+    {
+     "event": 6,
+     "pts": 53,
+     "against": 32,
+     "opp": 207565,
+     "result": "W"
+    },
+    {
+     "event": 7,
+     "pts": 54,
+     "against": 42,
+     "opp": 255427,
+     "result": "W"
+    },
+    {
+     "event": 8,
+     "pts": 43,
+     "against": 38,
+     "opp": 254700,
+     "result": "W"
+    },
+    {
+     "event": 9,
+     "pts": 45,
+     "against": 35,
+     "opp": 259835,
+     "result": "W"
+    },
+    {
+     "event": 10,
+     "pts": 34,
+     "against": 41,
+     "opp": 260926,
+     "result": "L"
+    },
+    {
+     "event": 11,
+     "pts": 43,
+     "against": 31,
+     "opp": 259872,
+     "result": "W"
+    },
+    {
+     "event": 12,
+     "pts": 32,
+     "against": 52,
+     "opp": 209435,
+     "result": "L"
+    },
+    {
+     "event": 13,
+     "pts": 45,
+     "against": 30,
+     "opp": 208632,
+     "result": "W"
+    },
+    {
+     "event": 14,
+     "pts": 44,
+     "against": 43,
+     "opp": 254549,
+     "result": "W"
+    },
+    {
+     "event": 15,
+     "pts": 28,
+     "against": 50,
+     "opp": 207565,
+     "result": "L"
+    },
+    {
+     "event": 16,
+     "pts": 0,
+     "against": 1,
+     "opp": 255427,
+     "result": "L"
+    }
+   ],
+   "live": true,
    "pos": 5,
-   "move": 0
+   "move": -1
   },
   {
    "league_entry": 254549,
    "manager": "Brad Hill",
    "team": "MAGA ERA",
    "w": 8,
-   "d": 0,
+   "d": 1,
    "l": 7,
-   "for": 686,
-   "against": 633,
-   "played": 15,
-   "points": 24,
+   "for": 687,
+   "against": 634,
+   "played": 16,
+   "points": 25,
    "diff": 53,
    "history": [
     {
@@ -3506,270 +3953,31 @@
      "against": 29,
      "opp": 209435,
      "result": "W"
-    }
-   ],
-   "live": false,
-   "pos": 6,
-   "move": 0
-  },
-  {
-   "league_entry": 208632,
-   "manager": "Stefano Babiolakis",
-   "team": "Iraola Coaster",
-   "w": 5,
-   "d": 1,
-   "l": 9,
-   "for": 519,
-   "against": 613,
-   "played": 15,
-   "points": 16,
-   "diff": -94,
-   "history": [
-    {
-     "event": 1,
-     "pts": 28,
-     "against": 38,
-     "opp": 209435,
-     "result": "L"
     },
     {
-     "event": 2,
-     "pts": 43,
-     "against": 43,
-     "opp": 207565,
+     "event": 16,
+     "pts": 1,
+     "against": 1,
+     "opp": 254700,
      "result": "D"
-    },
-    {
-     "event": 3,
-     "pts": 27,
-     "against": 30,
-     "opp": 254549,
-     "result": "L"
-    },
-    {
-     "event": 4,
-     "pts": 35,
-     "against": 50,
-     "opp": 242301,
-     "result": "L"
-    },
-    {
-     "event": 5,
-     "pts": 33,
-     "against": 44,
-     "opp": 255427,
-     "result": "L"
-    },
-    {
-     "event": 6,
-     "pts": 24,
-     "against": 45,
-     "opp": 254700,
-     "result": "L"
-    },
-    {
-     "event": 7,
-     "pts": 34,
-     "against": 29,
-     "opp": 259872,
-     "result": "W"
-    },
-    {
-     "event": 8,
-     "pts": 31,
-     "against": 26,
-     "opp": 259835,
-     "result": "W"
-    },
-    {
-     "event": 9,
-     "pts": 53,
-     "against": 45,
-     "opp": 260926,
-     "result": "W"
-    },
-    {
-     "event": 10,
-     "pts": 45,
-     "against": 40,
-     "opp": 209435,
-     "result": "W"
-    },
-    {
-     "event": 11,
-     "pts": 30,
-     "against": 41,
-     "opp": 207565,
-     "result": "L"
-    },
-    {
-     "event": 12,
-     "pts": 35,
-     "against": 62,
-     "opp": 254549,
-     "result": "L"
-    },
-    {
-     "event": 13,
-     "pts": 30,
-     "against": 45,
-     "opp": 242301,
-     "result": "L"
-    },
-    {
-     "event": 14,
-     "pts": 35,
-     "against": 26,
-     "opp": 255427,
-     "result": "W"
-    },
-    {
-     "event": 15,
-     "pts": 36,
-     "against": 49,
-     "opp": 254700,
-     "result": "L"
     }
    ],
-   "live": false,
-   "pos": 7,
-   "move": 0
-  },
-  {
-   "league_entry": 259835,
-   "manager": "Michael Lavarack",
-   "team": "Average",
-   "w": 5,
-   "d": 0,
-   "l": 10,
-   "for": 583,
-   "against": 641,
-   "played": 15,
-   "points": 15,
-   "diff": -58,
-   "history": [
-    {
-     "event": 1,
-     "pts": 37,
-     "against": 34,
-     "opp": 254700,
-     "result": "W"
-    },
-    {
-     "event": 2,
-     "pts": 52,
-     "against": 62,
-     "opp": 254549,
-     "result": "L"
-    },
-    {
-     "event": 3,
-     "pts": 52,
-     "against": 51,
-     "opp": 207565,
-     "result": "W"
-    },
-    {
-     "event": 4,
-     "pts": 28,
-     "against": 52,
-     "opp": 255427,
-     "result": "L"
-    },
-    {
-     "event": 5,
-     "pts": 40,
-     "against": 50,
-     "opp": 260926,
-     "result": "L"
-    },
-    {
-     "event": 6,
-     "pts": 31,
-     "against": 36,
-     "opp": 259872,
-     "result": "L"
-    },
-    {
-     "event": 7,
-     "pts": 30,
-     "against": 61,
-     "opp": 209435,
-     "result": "L"
-    },
-    {
-     "event": 8,
-     "pts": 26,
-     "against": 31,
-     "opp": 208632,
-     "result": "L"
-    },
-    {
-     "event": 9,
-     "pts": 35,
-     "against": 45,
-     "opp": 242301,
-     "result": "L"
-    },
-    {
-     "event": 10,
-     "pts": 53,
-     "against": 32,
-     "opp": 254700,
-     "result": "W"
-    },
-    {
-     "event": 11,
-     "pts": 21,
-     "against": 48,
-     "opp": 254549,
-     "result": "L"
-    },
-    {
-     "event": 12,
-     "pts": 22,
-     "against": 24,
-     "opp": 207565,
-     "result": "L"
-    },
-    {
-     "event": 13,
-     "pts": 36,
-     "against": 55,
-     "opp": 255427,
-     "result": "L"
-    },
-    {
-     "event": 14,
-     "pts": 56,
-     "against": 20,
-     "opp": 260926,
-     "result": "W"
-    },
-    {
-     "event": 15,
-     "pts": 64,
-     "against": 40,
-     "opp": 259872,
-     "result": "W"
-    }
-   ],
-   "live": false,
-   "pos": 8,
+   "live": true,
+   "pos": 6,
    "move": 0
   },
   {
    "league_entry": 259872,
    "manager": "Roscoe Hill",
    "team": "Mbeumo my Cunha",
-   "w": 5,
+   "w": 6,
    "d": 0,
    "l": 10,
-   "for": 573,
-   "against": 614,
-   "played": 15,
-   "points": 15,
-   "diff": -41,
+   "for": 579,
+   "against": 615,
+   "played": 16,
+   "points": 18,
+   "diff": -36,
    "history": [
     {
      "event": 1,
@@ -3876,23 +4084,290 @@
      "against": 64,
      "opp": 259835,
      "result": "L"
+    },
+    {
+     "event": 16,
+     "pts": 6,
+     "against": 1,
+     "opp": 208632,
+     "result": "W"
     }
    ],
-   "live": false,
+   "live": true,
+   "pos": 7,
+   "move": 2
+  },
+  {
+   "league_entry": 208632,
+   "manager": "Stefano Babiolakis",
+   "team": "Iraola Coaster",
+   "w": 5,
+   "d": 1,
+   "l": 10,
+   "for": 520,
+   "against": 619,
+   "played": 16,
+   "points": 16,
+   "diff": -99,
+   "history": [
+    {
+     "event": 1,
+     "pts": 28,
+     "against": 38,
+     "opp": 209435,
+     "result": "L"
+    },
+    {
+     "event": 2,
+     "pts": 43,
+     "against": 43,
+     "opp": 207565,
+     "result": "D"
+    },
+    {
+     "event": 3,
+     "pts": 27,
+     "against": 30,
+     "opp": 254549,
+     "result": "L"
+    },
+    {
+     "event": 4,
+     "pts": 35,
+     "against": 50,
+     "opp": 242301,
+     "result": "L"
+    },
+    {
+     "event": 5,
+     "pts": 33,
+     "against": 44,
+     "opp": 255427,
+     "result": "L"
+    },
+    {
+     "event": 6,
+     "pts": 24,
+     "against": 45,
+     "opp": 254700,
+     "result": "L"
+    },
+    {
+     "event": 7,
+     "pts": 34,
+     "against": 29,
+     "opp": 259872,
+     "result": "W"
+    },
+    {
+     "event": 8,
+     "pts": 31,
+     "against": 26,
+     "opp": 259835,
+     "result": "W"
+    },
+    {
+     "event": 9,
+     "pts": 53,
+     "against": 45,
+     "opp": 260926,
+     "result": "W"
+    },
+    {
+     "event": 10,
+     "pts": 45,
+     "against": 40,
+     "opp": 209435,
+     "result": "W"
+    },
+    {
+     "event": 11,
+     "pts": 30,
+     "against": 41,
+     "opp": 207565,
+     "result": "L"
+    },
+    {
+     "event": 12,
+     "pts": 35,
+     "against": 62,
+     "opp": 254549,
+     "result": "L"
+    },
+    {
+     "event": 13,
+     "pts": 30,
+     "against": 45,
+     "opp": 242301,
+     "result": "L"
+    },
+    {
+     "event": 14,
+     "pts": 35,
+     "against": 26,
+     "opp": 255427,
+     "result": "W"
+    },
+    {
+     "event": 15,
+     "pts": 36,
+     "against": 49,
+     "opp": 254700,
+     "result": "L"
+    },
+    {
+     "event": 16,
+     "pts": 1,
+     "against": 6,
+     "opp": 259872,
+     "result": "L"
+    }
+   ],
+   "live": true,
+   "pos": 8,
+   "move": -1
+  },
+  {
+   "league_entry": 259835,
+   "manager": "Michael Lavarack",
+   "team": "Average",
+   "w": 5,
+   "d": 0,
+   "l": 11,
+   "for": 583,
+   "against": 642,
+   "played": 16,
+   "points": 15,
+   "diff": -59,
+   "history": [
+    {
+     "event": 1,
+     "pts": 37,
+     "against": 34,
+     "opp": 254700,
+     "result": "W"
+    },
+    {
+     "event": 2,
+     "pts": 52,
+     "against": 62,
+     "opp": 254549,
+     "result": "L"
+    },
+    {
+     "event": 3,
+     "pts": 52,
+     "against": 51,
+     "opp": 207565,
+     "result": "W"
+    },
+    {
+     "event": 4,
+     "pts": 28,
+     "against": 52,
+     "opp": 255427,
+     "result": "L"
+    },
+    {
+     "event": 5,
+     "pts": 40,
+     "against": 50,
+     "opp": 260926,
+     "result": "L"
+    },
+    {
+     "event": 6,
+     "pts": 31,
+     "against": 36,
+     "opp": 259872,
+     "result": "L"
+    },
+    {
+     "event": 7,
+     "pts": 30,
+     "against": 61,
+     "opp": 209435,
+     "result": "L"
+    },
+    {
+     "event": 8,
+     "pts": 26,
+     "against": 31,
+     "opp": 208632,
+     "result": "L"
+    },
+    {
+     "event": 9,
+     "pts": 35,
+     "against": 45,
+     "opp": 242301,
+     "result": "L"
+    },
+    {
+     "event": 10,
+     "pts": 53,
+     "against": 32,
+     "opp": 254700,
+     "result": "W"
+    },
+    {
+     "event": 11,
+     "pts": 21,
+     "against": 48,
+     "opp": 254549,
+     "result": "L"
+    },
+    {
+     "event": 12,
+     "pts": 22,
+     "against": 24,
+     "opp": 207565,
+     "result": "L"
+    },
+    {
+     "event": 13,
+     "pts": 36,
+     "against": 55,
+     "opp": 255427,
+     "result": "L"
+    },
+    {
+     "event": 14,
+     "pts": 56,
+     "against": 20,
+     "opp": 260926,
+     "result": "W"
+    },
+    {
+     "event": 15,
+     "pts": 64,
+     "against": 40,
+     "opp": 259872,
+     "result": "W"
+    },
+    {
+     "event": 16,
+     "pts": 0,
+     "against": 1,
+     "opp": 209435,
+     "result": "L"
+    }
+   ],
+   "live": true,
    "pos": 9,
-   "move": 0
+   "move": -1
   },
   {
    "league_entry": 254700,
    "manager": "Matthew Xenakis",
    "team": "Doos",
    "w": 4,
-   "d": 0,
+   "d": 1,
    "l": 11,
-   "for": 582,
-   "against": 628,
-   "played": 15,
-   "points": 12,
+   "for": 583,
+   "against": 629,
+   "played": 16,
+   "points": 13,
    "diff": -46,
    "history": [
     {
@@ -3999,9 +4474,16 @@
      "against": 36,
      "opp": 208632,
      "result": "W"
+    },
+    {
+     "event": 16,
+     "pts": 1,
+     "against": 1,
+     "opp": 254549,
+     "result": "D"
     }
    ],
-   "live": false,
+   "live": true,
    "pos": 10,
    "move": 0
   }
@@ -4069,7 +4551,7 @@
      "club": "BRE",
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p502500.png",
      "pos": "FWD",
-     "points": 0,
+     "points": 4,
      "team_id": 4,
      "guessed": false
     }
@@ -4157,7 +4639,7 @@
      "club": "BRE",
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444180.png",
      "pos": "MID",
-     "points": 0,
+     "points": 1,
      "team_id": 4,
      "guessed": true
     },
@@ -4272,7 +4754,7 @@
      "club": "NEW",
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p613221.png",
      "pos": "FWD",
-     "points": 0,
+     "points": 1,
      "team_id": 17,
      "guessed": false
     }
@@ -4368,21 +4850,21 @@
      "guessed": true
     },
     {
+     "name": "Lewis-Potter",
+     "club": "BRE",
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p249231.png",
+     "pos": "MID",
+     "points": 1,
+     "team_id": 4,
+     "guessed": true
+    },
+    {
      "name": "Iwobi",
      "club": "FUL",
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p153133.png",
      "pos": "MID",
      "points": 0,
      "team_id": 10,
-     "guessed": true
-    },
-    {
-     "name": "Lewis-Potter",
-     "club": "BRE",
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p249231.png",
-     "pos": "MID",
-     "points": 0,
-     "team_id": 4,
      "guessed": true
     },
     {
@@ -4495,7 +4977,7 @@
      "club": "BRE",
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p200720.png",
      "pos": "GKP",
-     "points": 0,
+     "points": 1,
      "team_id": 4,
      "guessed": false
     },
@@ -4566,7 +5048,7 @@
      "club": "NEW",
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p487838.png",
      "pos": "DEF",
-     "points": 0,
+     "points": 1,
      "team_id": 17,
      "guessed": false
     },
@@ -4625,12 +5107,12 @@
    "pos": "MID",
    "outs": [
     {
-     "name": "Iwobi",
-     "club": "FUL"
-    },
-    {
      "name": "Lewis-Potter",
      "club": "BRE"
+    },
+    {
+     "name": "Iwobi",
+     "club": "FUL"
     },
     {
      "name": "Madueke",
@@ -4782,17 +5264,34 @@
   "gameweek": 16,
   "top": [
    {
+    "manager": "Roscoe Hill",
+    "points": 6,
+    "transfer_points": 0
+   },
+   {
     "manager": "Piers Rennie",
-    "points": 0,
+    "points": 5,
     "transfer_points": 0
    },
    {
     "manager": "Stefano Babiolakis",
-    "points": 0,
+    "points": 1,
     "transfer_points": 0
    },
    {
     "manager": "Nic Rubin",
+    "points": 1,
+    "transfer_points": 0
+   },
+   {
+    "manager": "Brad Hill",
+    "points": 1,
+    "transfer_points": 0
+   }
+  ],
+  "worst": [
+   {
+    "manager": "Michael Lavarack",
     "points": 0,
     "transfer_points": 0
    },
@@ -4802,35 +5301,18 @@
     "transfer_points": 0
    },
    {
-    "manager": "Brad Hill",
-    "points": 0,
-    "transfer_points": 0
-   }
-  ],
-  "worst": [
-   {
     "manager": "Mark Stone",
-    "points": 0,
-    "transfer_points": 0
-   },
-   {
-    "manager": "Roscoe Hill",
-    "points": 0,
-    "transfer_points": 0
-   },
-   {
-    "manager": "Michael Lavarack",
-    "points": 0,
+    "points": 1,
     "transfer_points": 0
    },
    {
     "manager": "Matthew Lees",
-    "points": 0,
+    "points": 1,
     "transfer_points": 0
    },
    {
     "manager": "Matthew Xenakis",
-    "points": 0,
+    "points": 1,
     "transfer_points": 0
    }
   ]
@@ -4850,8 +5332,13 @@
     },
     {
      "manager": "Brad Hill",
-     "points": 150,
+     "points": 151,
      "transfer_points": 12
+    },
+    {
+     "manager": "Roscoe Hill",
+     "points": 136,
+     "transfer_points": 0
     },
     {
      "manager": "Mattato Alcock",
@@ -4860,37 +5347,32 @@
     },
     {
      "manager": "Matthew Lees",
-     "points": 130,
+     "points": 131,
      "transfer_points": 12
     },
     {
-     "manager": "Roscoe Hill",
-     "points": 130,
-     "transfer_points": 0
-    },
-    {
      "manager": "Piers Rennie",
-     "points": 116,
+     "points": 121,
      "transfer_points": -7
     },
     {
      "manager": "Matthew Xenakis",
-     "points": 112,
+     "points": 113,
      "transfer_points": 2
     },
     {
      "manager": "Mark Stone",
-     "points": 107,
+     "points": 108,
      "transfer_points": 10
     },
     {
      "manager": "Stefano Babiolakis",
-     "points": 105,
+     "points": 106,
      "transfer_points": 4
     },
     {
      "manager": "Nic Rubin",
-     "points": 86,
+     "points": 87,
      "transfer_points": -15
     }
    ]
@@ -4898,12 +5380,12 @@
   "season": [
    {
     "manager": "Brad Hill",
-    "points": 729,
+    "points": 730,
     "transfer_points": 43
    },
    {
     "manager": "Matthew Lees",
-    "points": 686,
+    "points": 687,
     "transfer_points": 47
    },
    {
@@ -4913,12 +5395,12 @@
    },
    {
     "manager": "Nic Rubin",
-    "points": 647,
+    "points": 648,
     "transfer_points": -1
    },
    {
     "manager": "Mark Stone",
-    "points": 609,
+    "points": 610,
     "transfer_points": -18
    },
    {
@@ -4928,22 +5410,22 @@
    },
    {
     "manager": "Matthew Xenakis",
-    "points": 576,
+    "points": 577,
     "transfer_points": -6
    },
    {
     "manager": "Piers Rennie",
-    "points": 539,
+    "points": 544,
     "transfer_points": -42
    },
    {
     "manager": "Roscoe Hill",
-    "points": 538,
+    "points": 544,
     "transfer_points": -35
    },
    {
     "manager": "Stefano Babiolakis",
-    "points": 508,
+    "points": 509,
     "transfer_points": -11
    }
   ],
@@ -5152,6 +5634,14 @@
   "Piers Rennie": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Mark Stone",
+     "points": 5,
+     "against": 1,
+     "margin": 4,
+     "result": "W"
+    },
+    {
      "gameweek": 15,
      "opponent": "Mattato Alcock",
      "points": 50,
@@ -5275,10 +5765,10 @@
    "current_fixture": {
     "gameweek": 16,
     "opponent": "Mark Stone",
-    "points": 0,
-    "against": 0,
-    "started": false,
-    "live": false
+    "points": 5,
+    "against": 1,
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -5430,6 +5920,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Mark Stone",
+     "points": 5,
+     "against": 1,
+     "margin": 4,
+     "result": "W"
+    },
+    {
      "gameweek": 12,
      "opponent": "Michael Lavarack",
      "points": 24,
@@ -5460,14 +5958,6 @@
      "against": 33,
      "margin": -1,
      "result": "L"
-    },
-    {
-     "gameweek": 9,
-     "opponent": "Matthew Xenakis",
-     "points": 33,
-     "against": 30,
-     "margin": 3,
-     "result": "W"
     }
    ],
    "longest_win_streak": 5,
@@ -7455,7 +7945,7 @@
        "club": "BRE",
        "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p502500.png",
        "pos": "FWD",
-       "points": 0,
+       "points": 4,
        "team_id": 4,
        "guessed": false
       }
@@ -8169,6 +8659,14 @@
   "Stefano Babiolakis": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Roscoe Hill",
+     "points": 1,
+     "against": 6,
+     "margin": -5,
+     "result": "L"
+    },
+    {
      "gameweek": 15,
      "opponent": "Matthew Xenakis",
      "points": 36,
@@ -8292,10 +8790,10 @@
    "current_fixture": {
     "gameweek": 16,
     "opponent": "Roscoe Hill",
-    "points": 0,
-    "against": 0,
-    "started": false,
-    "live": false
+    "points": 1,
+    "against": 6,
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -8447,6 +8945,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Roscoe Hill",
+     "points": 1,
+     "against": 6,
+     "margin": -5,
+     "result": "L"
+    },
+    {
      "gameweek": 6,
      "opponent": "Matthew Xenakis",
      "points": 24,
@@ -8476,14 +8982,6 @@
      "points": 30,
      "against": 41,
      "margin": -11,
-     "result": "L"
-    },
-    {
-     "gameweek": 13,
-     "opponent": "Mattato Alcock",
-     "points": 30,
-     "against": 45,
-     "margin": -15,
      "result": "L"
     }
    ],
@@ -11046,6 +11544,14 @@
   "Nic Rubin": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Michael Lavarack",
+     "points": 1,
+     "against": 0,
+     "margin": 1,
+     "result": "W"
+    },
+    {
      "gameweek": 15,
      "opponent": "Brad Hill",
      "points": 29,
@@ -11169,10 +11675,10 @@
    "current_fixture": {
     "gameweek": 16,
     "opponent": "Michael Lavarack",
-    "points": 0,
+    "points": 1,
     "against": 0,
-    "started": false,
-    "live": false
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -11324,6 +11830,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Michael Lavarack",
+     "points": 1,
+     "against": 0,
+     "margin": 1,
+     "result": "W"
+    },
+    {
      "gameweek": 2,
      "opponent": "Mark Stone",
      "points": 21,
@@ -11354,14 +11868,6 @@
      "against": 60,
      "margin": -28,
      "result": "L"
-    },
-    {
-     "gameweek": 13,
-     "opponent": "Piers Rennie",
-     "points": 33,
-     "against": 32,
-     "margin": 1,
-     "result": "W"
     }
    ],
    "longest_win_streak": 4,
@@ -13505,7 +14011,7 @@
        "pos": "MID",
        "club": "BRE",
        "team_id": 4,
-       "points": 0
+       "points": 1
       },
       {
        "element": 123,
@@ -13533,7 +14039,7 @@
        "club": "BRE",
        "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p444180.png",
        "pos": "MID",
-       "points": 0,
+       "points": 1,
        "team_id": 4,
        "guessed": true
       },
@@ -14625,6 +15131,14 @@
   "Mattato Alcock": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Matthew Lees",
+     "points": 0,
+     "against": 1,
+     "margin": -1,
+     "result": "L"
+    },
+    {
      "gameweek": 15,
      "opponent": "Piers Rennie",
      "points": 28,
@@ -14749,9 +15263,9 @@
     "gameweek": 16,
     "opponent": "Matthew Lees",
     "points": 0,
-    "against": 0,
-    "started": false,
-    "live": false
+    "against": 1,
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -14903,6 +15417,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Matthew Lees",
+     "points": 0,
+     "against": 1,
+     "margin": -1,
+     "result": "L"
+    },
+    {
      "gameweek": 15,
      "opponent": "Piers Rennie",
      "points": 28,
@@ -14932,14 +15454,6 @@
      "points": 34,
      "against": 41,
      "margin": -7,
-     "result": "L"
-    },
-    {
-     "gameweek": 2,
-     "opponent": "Roscoe Hill",
-     "points": 36,
-     "against": 44,
-     "margin": -8,
      "result": "L"
     }
    ],
@@ -17464,6 +17978,14 @@
   "Brad Hill": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Matthew Xenakis",
+     "points": 1,
+     "against": 1,
+     "margin": 0,
+     "result": "D"
+    },
+    {
      "gameweek": 15,
      "opponent": "Nic Rubin",
      "points": 65,
@@ -17587,10 +18109,10 @@
    "current_fixture": {
     "gameweek": 16,
     "opponent": "Matthew Xenakis",
-    "points": 0,
-    "against": 0,
-    "started": false,
-    "live": false
+    "points": 1,
+    "against": 1,
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -17742,6 +18264,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Matthew Xenakis",
+     "points": 1,
+     "against": 1,
+     "margin": 0,
+     "result": "D"
+    },
+    {
      "gameweek": 3,
      "opponent": "Stefano Babiolakis",
      "points": 30,
@@ -17771,14 +18301,6 @@
      "points": 34,
      "against": 42,
      "margin": -8,
-     "result": "L"
-    },
-    {
-     "gameweek": 9,
-     "opponent": "Matthew Lees",
-     "points": 41,
-     "against": 67,
-     "margin": -26,
      "result": "L"
     }
    ],
@@ -19998,7 +20520,7 @@
        "club": "NEW",
        "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p613221.png",
        "pos": "FWD",
-       "points": 0,
+       "points": 1,
        "team_id": 17,
        "guessed": false
       }
@@ -20883,6 +21405,14 @@
   "Matthew Xenakis": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Brad Hill",
+     "points": 1,
+     "against": 1,
+     "margin": 0,
+     "result": "D"
+    },
+    {
      "gameweek": 15,
      "opponent": "Stefano Babiolakis",
      "points": 49,
@@ -21006,10 +21536,10 @@
    "current_fixture": {
     "gameweek": 16,
     "opponent": "Brad Hill",
-    "points": 0,
-    "against": 0,
-    "started": false,
-    "live": false
+    "points": 1,
+    "against": 1,
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -21161,6 +21691,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Brad Hill",
+     "points": 1,
+     "against": 1,
+     "margin": 0,
+     "result": "D"
+    },
+    {
      "gameweek": 14,
      "opponent": "Nic Rubin",
      "points": 25,
@@ -21190,14 +21728,6 @@
      "points": 33,
      "against": 51,
      "margin": -18,
-     "result": "L"
-    },
-    {
-     "gameweek": 5,
-     "opponent": "Nic Rubin",
-     "points": 33,
-     "against": 37,
-     "margin": -4,
      "result": "L"
     }
    ],
@@ -23088,19 +23618,19 @@
      "pos": "MID",
      "outs": [
       {
-       "element": 261,
-       "name": "Iwobi",
-       "pos": "MID",
-       "club": "FUL",
-       "team_id": 10,
-       "points": 0
-      },
-      {
        "element": 86,
        "name": "Lewis-Potter",
        "pos": "MID",
        "club": "BRE",
        "team_id": 4,
+       "points": 1
+      },
+      {
+       "element": 261,
+       "name": "Iwobi",
+       "pos": "MID",
+       "club": "FUL",
+       "team_id": 10,
        "points": 0
       },
       {
@@ -23216,21 +23746,21 @@
        "guessed": true
       },
       {
+       "name": "Lewis-Potter",
+       "club": "BRE",
+       "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p249231.png",
+       "pos": "MID",
+       "points": 1,
+       "team_id": 4,
+       "guessed": true
+      },
+      {
        "name": "Iwobi",
        "club": "FUL",
        "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p153133.png",
        "pos": "MID",
        "points": 0,
        "team_id": 10,
-       "guessed": true
-      },
-      {
-       "name": "Lewis-Potter",
-       "club": "BRE",
-       "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p249231.png",
-       "pos": "MID",
-       "points": 0,
-       "team_id": 4,
        "guessed": true
       },
       {
@@ -24013,6 +24543,14 @@
   "Matthew Lees": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Mattato Alcock",
+     "points": 1,
+     "against": 0,
+     "margin": 1,
+     "result": "W"
+    },
+    {
      "gameweek": 15,
      "opponent": "Mark Stone",
      "points": 37,
@@ -24136,10 +24674,10 @@
    "current_fixture": {
     "gameweek": 16,
     "opponent": "Mattato Alcock",
-    "points": 0,
+    "points": 1,
     "against": 0,
-    "started": false,
-    "live": false
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -24291,6 +24829,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Mattato Alcock",
+     "points": 1,
+     "against": 0,
+     "margin": 1,
+     "result": "W"
+    },
+    {
      "gameweek": 10,
      "opponent": "Piers Rennie",
      "points": 21,
@@ -24321,14 +24867,6 @@
      "against": 46,
      "margin": -15,
      "result": "L"
-    },
-    {
-     "gameweek": 6,
-     "opponent": "Mark Stone",
-     "points": 33,
-     "against": 30,
-     "margin": 3,
-     "result": "W"
     }
    ],
    "longest_win_streak": 5,
@@ -26732,6 +27270,14 @@
   "Michael Lavarack": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Nic Rubin",
+     "points": 0,
+     "against": 1,
+     "margin": -1,
+     "result": "L"
+    },
+    {
      "gameweek": 15,
      "opponent": "Roscoe Hill",
      "points": 64,
@@ -26856,9 +27402,9 @@
     "gameweek": 16,
     "opponent": "Nic Rubin",
     "points": 0,
-    "against": 0,
-    "started": false,
-    "live": false
+    "against": 1,
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -27010,6 +27556,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Nic Rubin",
+     "points": 0,
+     "against": 1,
+     "margin": -1,
+     "result": "L"
+    },
+    {
      "gameweek": 11,
      "opponent": "Brad Hill",
      "points": 21,
@@ -27039,14 +27593,6 @@
      "points": 28,
      "against": 52,
      "margin": -24,
-     "result": "L"
-    },
-    {
-     "gameweek": 7,
-     "opponent": "Nic Rubin",
-     "points": 30,
-     "against": 61,
-     "margin": -31,
      "result": "L"
     }
    ],
@@ -29457,6 +30003,14 @@
   "Roscoe Hill": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Stefano Babiolakis",
+     "points": 6,
+     "against": 1,
+     "margin": 5,
+     "result": "W"
+    },
+    {
      "gameweek": 15,
      "opponent": "Michael Lavarack",
      "points": 40,
@@ -29580,10 +30134,10 @@
    "current_fixture": {
     "gameweek": 16,
     "opponent": "Stefano Babiolakis",
-    "points": 0,
-    "against": 0,
-    "started": false,
-    "live": false
+    "points": 6,
+    "against": 1,
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -29735,6 +30289,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Stefano Babiolakis",
+     "points": 6,
+     "against": 1,
+     "margin": 5,
+     "result": "W"
+    },
+    {
      "gameweek": 3,
      "opponent": "Matthew Lees",
      "points": 21,
@@ -29763,14 +30325,6 @@
      "opponent": "Piers Rennie",
      "points": 30,
      "against": 42,
-     "margin": -12,
-     "result": "L"
-    },
-    {
-     "gameweek": 11,
-     "opponent": "Mattato Alcock",
-     "points": 31,
-     "against": 43,
      "margin": -12,
      "result": "L"
     }
@@ -31684,7 +32238,7 @@
        "club": "BRE",
        "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p200720.png",
        "pos": "GKP",
-       "points": 0,
+       "points": 1,
        "team_id": 4,
        "guessed": false
       },
@@ -32558,6 +33112,14 @@
   "Mark Stone": {
    "fixtures": [
     {
+     "gameweek": 16,
+     "opponent": "Piers Rennie",
+     "points": 1,
+     "against": 5,
+     "margin": -4,
+     "result": "L"
+    },
+    {
      "gameweek": 15,
      "opponent": "Matthew Lees",
      "points": 38,
@@ -32681,10 +33243,10 @@
    "current_fixture": {
     "gameweek": 16,
     "opponent": "Piers Rennie",
-    "points": 0,
-    "against": 0,
-    "started": false,
-    "live": false
+    "points": 1,
+    "against": 5,
+    "started": true,
+    "live": true
    },
    "future_fixtures": [
     {
@@ -32836,6 +33398,14 @@
    ],
    "lowest_scores": [
     {
+     "gameweek": 16,
+     "opponent": "Piers Rennie",
+     "points": 1,
+     "against": 5,
+     "margin": -4,
+     "result": "L"
+    },
+    {
      "gameweek": 14,
      "opponent": "Michael Lavarack",
      "points": 20,
@@ -32866,18 +33436,10 @@
      "against": 37,
      "margin": 1,
      "result": "L"
-    },
-    {
-     "gameweek": 1,
-     "opponent": "Mattato Alcock",
-     "points": 39,
-     "against": 34,
-     "margin": 5,
-     "result": "W"
     }
    ],
    "longest_win_streak": 5,
-   "longest_loss_streak": 2,
+   "longest_loss_streak": 3,
    "best_player": {
     "gameweek": 4,
     "name": "Gro\u00df",
@@ -34856,7 +35418,7 @@
        "club": "NEW",
        "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p487838.png",
        "pos": "DEF",
-       "points": 0,
+       "points": 1,
        "team_id": 17,
        "guessed": false
       },
@@ -36585,19 +37147,19 @@
      {
       "rank": 1,
       "manager": "Nic Rubin",
-      "value": 33,
+      "value": 36,
       "amount": 60
      },
      {
       "rank": 2,
-      "manager": "Mark Stone",
+      "manager": "Matthew Lees",
       "value": 30,
       "amount": 40
      },
      {
       "rank": 3,
-      "manager": "Matthew Lees",
-      "value": 27,
+      "manager": "Mark Stone",
+      "value": 30,
       "amount": 20
      }
     ]
@@ -36609,7 +37171,7 @@
      {
       "rank": 1,
       "manager": "Brad Hill",
-      "value": 686,
+      "value": 687,
       "amount": 10
      }
     ]
@@ -36621,7 +37183,7 @@
      {
       "rank": 1,
       "manager": "Brad Hill",
-      "value": 729,
+      "value": 730,
       "amount": 10
      }
     ]
@@ -36780,16 +37342,16 @@
     "amount": 76
    },
    {
-    "manager": "Mark Stone",
-    "amount": 40
+    "manager": "Matthew Lees",
+    "amount": 50
    },
    {
     "manager": "Brad Hill",
     "amount": 34
    },
    {
-    "manager": "Matthew Lees",
-    "amount": 30
+    "manager": "Mark Stone",
+    "amount": 20
    },
    {
     "manager": "Mattato Alcock",
@@ -36813,48 +37375,48 @@
   "luckiest": [
    {
     "manager": "Matthew Lees",
-    "avg_against": 38.0
+    "avg_against": 35.6
    },
    {
     "manager": "Piers Rennie",
-    "avg_against": 38.3
-   },
-   {
-    "manager": "Mark Stone",
-    "avg_against": 39.2
+    "avg_against": 36.0
    },
    {
     "manager": "Mattato Alcock",
-    "avg_against": 39.3
+    "avg_against": 36.9
+   },
+   {
+    "manager": "Mark Stone",
+    "avg_against": 37.1
    },
    {
     "manager": "Nic Rubin",
-    "avg_against": 40.8
+    "avg_against": 38.2
    }
   ],
   "unluckiest": [
    {
     "manager": "Michael Lavarack",
-    "avg_against": 42.7
+    "avg_against": 40.1
    },
    {
     "manager": "Brad Hill",
-    "avg_against": 42.2
+    "avg_against": 39.6
    },
    {
     "manager": "Matthew Xenakis",
-    "avg_against": 41.9
-   },
-   {
-    "manager": "Roscoe Hill",
-    "avg_against": 40.9
+    "avg_against": 39.3
    },
    {
     "manager": "Stefano Babiolakis",
-    "avg_against": 40.9
+    "avg_against": 38.7
+   },
+   {
+    "manager": "Roscoe Hill",
+    "avg_against": 38.4
    }
   ],
-  "average": 40.4
+  "average": 38.0
  },
  "pot": {
   "base": 200,
