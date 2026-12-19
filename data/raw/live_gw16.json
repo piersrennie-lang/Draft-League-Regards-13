@@ -3656,6 +3656,12 @@
        "stat": "minutes"
       },
       {
+       "name": "Goals conceded",
+       "points": -2,
+       "value": 4,
+       "stat": "goals_conceded"
+      },
+      {
        "name": "Red cards",
        "points": -3,
        "value": 1,
@@ -3670,7 +3676,7 @@
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
@@ -3678,7 +3684,7 @@
     "red_cards": 1,
     "saves": 1,
     "bonus": 0,
-    "bps": -8,
+    "bps": -20,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
@@ -3692,7 +3698,7 @@
     "recoveries": 4,
     "tackles": 0,
     "defensive_contribution": 0,
-    "total_points": -2,
+    "total_points": -4,
     "in_dreamteam": false
    }
   },
@@ -3703,25 +3709,37 @@
       {
        "name": "Minutes played",
        "points": 1,
-       "value": 12,
+       "value": 57,
        "stat": "minutes"
+      },
+      {
+       "name": "Goals conceded",
+       "points": -2,
+       "value": 4,
+       "stat": "goals_conceded"
+      },
+      {
+       "name": "Saves",
+       "points": 1,
+       "value": 5,
+       "stat": "saves"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 12,
+    "minutes": 57,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
     "yellow_cards": 0,
     "red_cards": 0,
-    "saves": 0,
+    "saves": 5,
     "bonus": 0,
     "bps": -1,
     "influence": 0.0,
@@ -3732,13 +3750,13 @@
     "expected_goals": 0.0,
     "expected_assists": 0.0,
     "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.1,
+    "expected_goals_conceded": 1.26,
     "clearances_blocks_interceptions": 0,
-    "recoveries": 2,
+    "recoveries": 6,
     "tackles": 0,
     "defensive_contribution": 0,
-    "total_points": 1,
-    "in_dreamteam": true
+    "total_points": 0,
+    "in_dreamteam": false
    }
   },
   "84": {
@@ -3792,20 +3810,26 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
+      },
+      {
+       "name": "Goals conceded",
+       "points": -2,
+       "value": 4,
+       "stat": "goals_conceded"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
@@ -3813,22 +3837,22 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": -8,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.0,
+    "expected_goals": 0.16,
     "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.18,
+    "expected_goal_involvements": 0.16,
+    "expected_goals_conceded": 1.34,
     "clearances_blocks_interceptions": 4,
-    "recoveries": 1,
+    "recoveries": 2,
     "tackles": 0,
     "defensive_contribution": 4,
-    "total_points": 1,
-    "in_dreamteam": true
+    "total_points": 0,
+    "in_dreamteam": false
    }
   },
   "86": {
@@ -3837,8 +3861,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 62,
        "stat": "minutes"
       }
      ],
@@ -3846,11 +3870,11 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 62,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
@@ -3858,21 +3882,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 7,
+    "bps": 12,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.07,
+    "expected_goals": 0.13,
     "expected_assists": 0.01,
-    "expected_goal_involvements": 0.08,
-    "expected_goals_conceded": 0.18,
+    "expected_goal_involvements": 0.14,
+    "expected_goals_conceded": 0.76,
     "clearances_blocks_interceptions": 0,
     "recoveries": 2,
-    "tackles": 1,
-    "defensive_contribution": 3,
-    "total_points": 1,
+    "tackles": 2,
+    "defensive_contribution": 4,
+    "total_points": 2,
     "in_dreamteam": false
    }
   },
@@ -3882,20 +3906,32 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
+      },
+      {
+       "name": "Goals conceded",
+       "points": -2,
+       "value": 4,
+       "stat": "goals_conceded"
+      },
+      {
+       "name": "Defensive Contribution",
+       "points": 2,
+       "value": 12,
+       "stat": "defensive_contribution"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
@@ -3903,21 +3939,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 3,
+    "bps": 1,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.0,
-    "expected_assists": 0.02,
-    "expected_goal_involvements": 0.02,
-    "expected_goals_conceded": 0.18,
-    "clearances_blocks_interceptions": 5,
+    "expected_goals": 0.21,
+    "expected_assists": 0.04,
+    "expected_goal_involvements": 0.25,
+    "expected_goals_conceded": 1.34,
+    "clearances_blocks_interceptions": 12,
     "recoveries": 0,
     "tackles": 0,
-    "defensive_contribution": 5,
-    "total_points": 1,
+    "defensive_contribution": 12,
+    "total_points": 2,
     "in_dreamteam": true
    }
   },
@@ -3927,20 +3963,26 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
+      },
+      {
+       "name": "Goals conceded",
+       "points": -2,
+       "value": 4,
+       "stat": "goals_conceded"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
@@ -3948,22 +3990,22 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 2,
+    "bps": 1,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
     "expected_goals": 0.0,
-    "expected_assists": 0.01,
-    "expected_goal_involvements": 0.01,
-    "expected_goals_conceded": 0.18,
-    "clearances_blocks_interceptions": 2,
-    "recoveries": 3,
-    "tackles": 1,
-    "defensive_contribution": 3,
-    "total_points": 1,
-    "in_dreamteam": true
+    "expected_assists": 0.06,
+    "expected_goal_involvements": 0.06,
+    "expected_goals_conceded": 1.34,
+    "clearances_blocks_interceptions": 5,
+    "recoveries": 7,
+    "tackles": 2,
+    "defensive_contribution": 7,
+    "total_points": 0,
+    "in_dreamteam": false
    }
   },
   "89": {
@@ -4197,8 +4239,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 0,
-       "value": 0,
+       "points": 1,
+       "value": 27,
        "stat": "minutes"
       }
      ],
@@ -4206,7 +4248,7 @@
     ]
    ],
    "stats": {
-    "minutes": 0,
+    "minutes": 27,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -4218,21 +4260,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": 4,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 0,
-    "expected_goals": 0.0,
+    "expected_goals": 0.04,
     "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.0,
-    "clearances_blocks_interceptions": 0,
+    "expected_goal_involvements": 0.04,
+    "expected_goals_conceded": 0.58,
+    "clearances_blocks_interceptions": 1,
     "recoveries": 0,
     "tackles": 0,
-    "defensive_contribution": 0,
-    "total_points": 0,
+    "defensive_contribution": 1,
+    "total_points": 1,
     "in_dreamteam": false
    }
   },
@@ -4242,8 +4284,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 62,
        "stat": "minutes"
       },
       {
@@ -4251,45 +4293,39 @@
        "points": 5,
        "value": 1,
        "stat": "goals_scored"
-      },
-      {
-       "name": "Bonus",
-       "points": 3,
-       "value": 3,
-       "stat": "bonus"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 62,
     "goals_scored": 1,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 0,
-    "bonus": 3,
-    "bps": 27,
+    "bonus": 0,
+    "bps": 30,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.3,
-    "expected_assists": 0.11,
-    "expected_goal_involvements": 0.41,
-    "expected_goals_conceded": 0.18,
+    "expected_goals": 0.37,
+    "expected_assists": 0.13,
+    "expected_goal_involvements": 0.5,
+    "expected_goals_conceded": 0.76,
     "clearances_blocks_interceptions": 2,
     "recoveries": 3,
-    "tackles": 0,
-    "defensive_contribution": 5,
-    "total_points": 9,
+    "tackles": 1,
+    "defensive_contribution": 6,
+    "total_points": 7,
     "in_dreamteam": true
    }
   },
@@ -4344,8 +4380,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 0,
-       "value": 0,
+       "points": 1,
+       "value": 9,
        "stat": "minutes"
       }
      ],
@@ -4353,7 +4389,7 @@
     ]
    ],
    "stats": {
-    "minutes": 0,
+    "minutes": 9,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -4365,7 +4401,7 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": 5,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
@@ -4374,12 +4410,12 @@
     "expected_goals": 0.0,
     "expected_assists": 0.0,
     "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.0,
+    "expected_goals_conceded": 0.28,
     "clearances_blocks_interceptions": 0,
     "recoveries": 0,
-    "tackles": 0,
-    "defensive_contribution": 0,
-    "total_points": 0,
+    "tackles": 1,
+    "defensive_contribution": 1,
+    "total_points": 1,
     "in_dreamteam": false
    }
   },
@@ -4389,8 +4425,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
       }
      ],
@@ -4398,11 +4434,11 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
@@ -4410,22 +4446,22 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 2,
+    "bps": 12,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
     "expected_goals": 0.0,
-    "expected_assists": 0.01,
-    "expected_goal_involvements": 0.01,
-    "expected_goals_conceded": 0.18,
-    "clearances_blocks_interceptions": 2,
-    "recoveries": 1,
-    "tackles": 0,
-    "defensive_contribution": 3,
-    "total_points": 1,
-    "in_dreamteam": true
+    "expected_assists": 0.07,
+    "expected_goal_involvements": 0.07,
+    "expected_goals_conceded": 1.34,
+    "clearances_blocks_interceptions": 4,
+    "recoveries": 3,
+    "tackles": 1,
+    "defensive_contribution": 8,
+    "total_points": 2,
+    "in_dreamteam": false
    }
   },
   "99": {
@@ -4569,8 +4605,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 0,
-       "value": 0,
+       "points": 1,
+       "value": 27,
        "stat": "minutes"
       }
      ],
@@ -4578,7 +4614,7 @@
     ]
    ],
    "stats": {
-    "minutes": 0,
+    "minutes": 27,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -4590,21 +4626,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": 10,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 0,
-    "expected_goals": 0.0,
-    "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.0,
+    "expected_goals": 0.06,
+    "expected_assists": 0.01,
+    "expected_goal_involvements": 0.07,
+    "expected_goals_conceded": 0.58,
     "clearances_blocks_interceptions": 0,
-    "recoveries": 0,
-    "tackles": 0,
-    "defensive_contribution": 0,
-    "total_points": 0,
+    "recoveries": 4,
+    "tackles": 2,
+    "defensive_contribution": 6,
+    "total_points": 1,
     "in_dreamteam": false
    }
   },
@@ -4704,8 +4740,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
       }
      ],
@@ -4713,11 +4749,11 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
@@ -4725,21 +4761,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 4,
+    "bps": 12,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.08,
+    "expected_goals": 0.14,
     "expected_assists": 0.01,
-    "expected_goal_involvements": 0.09,
-    "expected_goals_conceded": 0.18,
-    "clearances_blocks_interceptions": 1,
-    "recoveries": 1,
-    "tackles": 1,
-    "defensive_contribution": 3,
-    "total_points": 1,
+    "expected_goal_involvements": 0.15,
+    "expected_goals_conceded": 1.34,
+    "clearances_blocks_interceptions": 3,
+    "recoveries": 3,
+    "tackles": 2,
+    "defensive_contribution": 8,
+    "total_points": 2,
     "in_dreamteam": false
    }
   },
@@ -4749,8 +4785,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 80,
        "stat": "minutes"
       },
       {
@@ -4764,11 +4800,11 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 80,
     "goals_scored": 0,
     "assists": 1,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
@@ -4776,21 +4812,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 11,
+    "bps": 13,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.26,
-    "expected_assists": 0.22,
-    "expected_goal_involvements": 0.48,
-    "expected_goals_conceded": 0.18,
+    "expected_goals": 0.36,
+    "expected_assists": 0.23,
+    "expected_goal_involvements": 0.59,
+    "expected_goals_conceded": 1.06,
     "clearances_blocks_interceptions": 1,
     "recoveries": 0,
     "tackles": 1,
     "defensive_contribution": 2,
-    "total_points": 4,
+    "total_points": 5,
     "in_dreamteam": true
    }
   },
@@ -18210,16 +18246,22 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 75,
        "stat": "minutes"
+      },
+      {
+       "name": "Yellow cards",
+       "points": -1,
+       "value": 1,
+       "stat": "yellow_cards"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 75,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -18227,24 +18269,24 @@
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
-    "yellow_cards": 0,
+    "yellow_cards": 1,
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 4,
+    "bps": 10,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
     "expected_goals": 0.0,
-    "expected_assists": 0.01,
-    "expected_goal_involvements": 0.01,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 6,
+    "expected_assists": 0.04,
+    "expected_goal_involvements": 0.04,
+    "expected_goals_conceded": 1.35,
+    "clearances_blocks_interceptions": 9,
     "recoveries": 0,
-    "tackles": 0,
-    "defensive_contribution": 6,
+    "tackles": 1,
+    "defensive_contribution": 10,
     "total_points": 1,
     "in_dreamteam": false
    }
@@ -20010,8 +20052,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
       }
      ],
@@ -20019,7 +20061,7 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -20031,21 +20073,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": -2,
+    "bps": 7,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
     "expected_goals": 0.0,
-    "expected_assists": 0.01,
-    "expected_goal_involvements": 0.01,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 2,
-    "recoveries": 1,
+    "expected_assists": 0.03,
+    "expected_goal_involvements": 0.03,
+    "expected_goals_conceded": 1.51,
+    "clearances_blocks_interceptions": 5,
+    "recoveries": 5,
     "tackles": 1,
-    "defensive_contribution": 3,
-    "total_points": 1,
+    "defensive_contribution": 6,
+    "total_points": 2,
     "in_dreamteam": false
    }
   },
@@ -20100,8 +20142,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 0,
-       "value": 0,
+       "points": 1,
+       "value": 31,
        "stat": "minutes"
       }
      ],
@@ -20109,7 +20151,7 @@
     ]
    ],
    "stats": {
-    "minutes": 0,
+    "minutes": 31,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -20121,21 +20163,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": 9,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 0,
-    "expected_goals": 0.0,
+    "expected_goals": 0.03,
     "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.0,
-    "clearances_blocks_interceptions": 0,
-    "recoveries": 0,
+    "expected_goal_involvements": 0.03,
+    "expected_goals_conceded": 0.58,
+    "clearances_blocks_interceptions": 5,
+    "recoveries": 3,
     "tackles": 0,
-    "defensive_contribution": 0,
-    "total_points": 0,
+    "defensive_contribution": 5,
+    "total_points": 1,
     "in_dreamteam": false
    }
   },
@@ -20146,13 +20188,13 @@
       {
        "name": "Minutes played",
        "points": 1,
-       "value": 45,
+       "value": 58,
        "stat": "minutes"
       },
       {
        "name": "Defensive Contribution",
        "points": 2,
-       "value": 10,
+       "value": 14,
        "stat": "defensive_contribution"
       }
      ],
@@ -20160,7 +20202,7 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 58,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -20172,7 +20214,7 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 2,
+    "bps": 3,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
@@ -20181,11 +20223,11 @@
     "expected_goals": 0.0,
     "expected_assists": 0.01,
     "expected_goal_involvements": 0.01,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 9,
+    "expected_goals_conceded": 0.93,
+    "clearances_blocks_interceptions": 13,
     "recoveries": 2,
     "tackles": 1,
-    "defensive_contribution": 10,
+    "defensive_contribution": 14,
     "total_points": 3,
     "in_dreamteam": true
    }
@@ -20196,8 +20238,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
       },
       {
@@ -20207,17 +20249,17 @@
        "stat": "assists"
       },
       {
-       "name": "Bonus",
-       "points": 1,
-       "value": 1,
-       "stat": "bonus"
+       "name": "Defensive Contribution",
+       "points": 2,
+       "value": 11,
+       "stat": "defensive_contribution"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
     "assists": 1,
     "clean_sheets": 0,
@@ -20228,22 +20270,22 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 0,
-    "bonus": 1,
-    "bps": 14,
+    "bonus": 0,
+    "bps": 25,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
     "expected_goals": 0.0,
-    "expected_assists": 0.02,
-    "expected_goal_involvements": 0.02,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 4,
-    "recoveries": 1,
-    "tackles": 1,
-    "defensive_contribution": 5,
-    "total_points": 5,
+    "expected_assists": 0.07,
+    "expected_goal_involvements": 0.07,
+    "expected_goals_conceded": 1.51,
+    "clearances_blocks_interceptions": 9,
+    "recoveries": 4,
+    "tackles": 2,
+    "defensive_contribution": 11,
+    "total_points": 7,
     "in_dreamteam": true
    }
   },
@@ -20388,20 +20430,26 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
       },
       {
        "name": "Goals scored",
-       "points": 5,
-       "value": 1,
+       "points": 10,
+       "value": 2,
        "stat": "goals_scored"
       },
       {
+       "name": "Assists",
+       "points": 3,
+       "value": 1,
+       "stat": "assists"
+      },
+      {
        "name": "Bonus",
-       "points": 2,
-       "value": 2,
+       "points": 3,
+       "value": 3,
        "stat": "bonus"
       }
      ],
@@ -20409,9 +20457,9 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
-    "goals_scored": 1,
-    "assists": 0,
+    "minutes": 90,
+    "goals_scored": 2,
+    "assists": 1,
     "clean_sheets": 0,
     "goals_conceded": 1,
     "own_goals": 0,
@@ -20420,22 +20468,22 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 0,
-    "bonus": 2,
-    "bps": 24,
+    "bonus": 3,
+    "bps": 68,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.07,
-    "expected_assists": 0.03,
-    "expected_goal_involvements": 0.1,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 1,
-    "recoveries": 1,
-    "tackles": 1,
-    "defensive_contribution": 3,
-    "total_points": 8,
+    "expected_goals": 0.34,
+    "expected_assists": 0.25,
+    "expected_goal_involvements": 0.59,
+    "expected_goals_conceded": 1.51,
+    "clearances_blocks_interceptions": 2,
+    "recoveries": 3,
+    "tackles": 2,
+    "defensive_contribution": 7,
+    "total_points": 18,
     "in_dreamteam": true
    }
   },
@@ -20445,8 +20493,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 0,
-       "value": 0,
+       "points": 1,
+       "value": 7,
        "stat": "minutes"
       }
      ],
@@ -20454,7 +20502,7 @@
     ]
    ],
    "stats": {
-    "minutes": 0,
+    "minutes": 7,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -20466,21 +20514,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": 3,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 0,
     "expected_goals": 0.0,
-    "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.0,
+    "expected_assists": 0.01,
+    "expected_goal_involvements": 0.01,
+    "expected_goals_conceded": 0.16,
     "clearances_blocks_interceptions": 0,
-    "recoveries": 0,
+    "recoveries": 1,
     "tackles": 0,
-    "defensive_contribution": 0,
-    "total_points": 0,
+    "defensive_contribution": 1,
+    "total_points": 1,
     "in_dreamteam": false
    }
   },
@@ -20535,42 +20583,60 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
+      },
+      {
+       "name": "Assists",
+       "points": 3,
+       "value": 1,
+       "stat": "assists"
+      },
+      {
+       "name": "Yellow cards",
+       "points": -1,
+       "value": 1,
+       "stat": "yellow_cards"
+      },
+      {
+       "name": "Bonus",
+       "points": 2,
+       "value": 2,
+       "stat": "bonus"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
-    "assists": 0,
+    "assists": 1,
     "clean_sheets": 0,
     "goals_conceded": 1,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
-    "yellow_cards": 0,
+    "yellow_cards": 1,
     "red_cards": 0,
     "saves": 0,
-    "bonus": 0,
-    "bps": 8,
+    "bonus": 2,
+    "bps": 33,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.0,
-    "expected_assists": 0.04,
-    "expected_goal_involvements": 0.04,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 1,
-    "recoveries": 2,
-    "tackles": 2,
-    "defensive_contribution": 5,
-    "total_points": 1,
+    "expected_goals": 0.03,
+    "expected_assists": 0.1,
+    "expected_goal_involvements": 0.13,
+    "expected_goals_conceded": 1.51,
+    "clearances_blocks_interceptions": 3,
+    "recoveries": 4,
+    "tackles": 3,
+    "defensive_contribution": 10,
+    "total_points": 6,
     "in_dreamteam": true
    }
   },
@@ -20580,18 +20646,24 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 82,
        "stat": "minutes"
+      },
+      {
+       "name": "Assists",
+       "points": 3,
+       "value": 1,
+       "stat": "assists"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 82,
     "goals_scored": 0,
-    "assists": 0,
+    "assists": 1,
     "clean_sheets": 0,
     "goals_conceded": 1,
     "own_goals": 0,
@@ -20601,22 +20673,22 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 7,
+    "bps": 24,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.06,
-    "expected_assists": 0.28,
-    "expected_goal_involvements": 0.34,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 1,
-    "recoveries": 2,
-    "tackles": 0,
-    "defensive_contribution": 3,
-    "total_points": 1,
-    "in_dreamteam": false
+    "expected_goals": 0.16,
+    "expected_assists": 0.31,
+    "expected_goal_involvements": 0.47,
+    "expected_goals_conceded": 1.35,
+    "clearances_blocks_interceptions": 2,
+    "recoveries": 3,
+    "tackles": 1,
+    "defensive_contribution": 6,
+    "total_points": 5,
+    "in_dreamteam": true
    }
   },
   "458": {
@@ -20626,8 +20698,14 @@
       {
        "name": "Minutes played",
        "points": 1,
-       "value": 45,
+       "value": 58,
        "stat": "minutes"
+      },
+      {
+       "name": "Goals scored",
+       "points": 5,
+       "value": 1,
+       "stat": "goals_scored"
       },
       {
        "name": "Yellow cards",
@@ -20640,8 +20718,8 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
-    "goals_scored": 0,
+    "minutes": 58,
+    "goals_scored": 1,
     "assists": 0,
     "clean_sheets": 0,
     "goals_conceded": 1,
@@ -20652,22 +20730,22 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 6,
+    "bps": 30,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.0,
+    "expected_goals": 0.22,
     "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 0,
+    "expected_goal_involvements": 0.22,
+    "expected_goals_conceded": 0.93,
+    "clearances_blocks_interceptions": 3,
     "recoveries": 1,
     "tackles": 3,
-    "defensive_contribution": 4,
-    "total_points": 0,
-    "in_dreamteam": false
+    "defensive_contribution": 7,
+    "total_points": 5,
+    "in_dreamteam": true
    }
   },
   "459": {
@@ -20676,16 +20754,22 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
+      },
+      {
+       "name": "Defensive Contribution",
+       "points": 2,
+       "value": 12,
+       "stat": "defensive_contribution"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -20697,21 +20781,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 5,
+    "bps": 16,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.0,
-    "expected_assists": 0.01,
-    "expected_goal_involvements": 0.01,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 3,
-    "recoveries": 2,
-    "tackles": 1,
-    "defensive_contribution": 6,
-    "total_points": 1,
+    "expected_goals": 0.19,
+    "expected_assists": 0.05,
+    "expected_goal_involvements": 0.24,
+    "expected_goals_conceded": 1.51,
+    "clearances_blocks_interceptions": 7,
+    "recoveries": 3,
+    "tackles": 2,
+    "defensive_contribution": 12,
+    "total_points": 4,
     "in_dreamteam": false
    }
   },
@@ -20721,8 +20805,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 0,
-       "value": 0,
+       "points": 1,
+       "value": 31,
        "stat": "minutes"
       }
      ],
@@ -20730,7 +20814,7 @@
     ]
    ],
    "stats": {
-    "minutes": 0,
+    "minutes": 31,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -20748,15 +20832,15 @@
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 0,
-    "expected_goals": 0.0,
-    "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.0,
-    "clearances_blocks_interceptions": 0,
-    "recoveries": 0,
+    "expected_goals": 0.1,
+    "expected_assists": 0.01,
+    "expected_goal_involvements": 0.11,
+    "expected_goals_conceded": 0.58,
+    "clearances_blocks_interceptions": 1,
+    "recoveries": 1,
     "tackles": 0,
-    "defensive_contribution": 0,
-    "total_points": 0,
+    "defensive_contribution": 2,
+    "total_points": 1,
     "in_dreamteam": false
    }
   },
@@ -20901,16 +20985,22 @@
      [
       {
        "name": "Minutes played",
-       "points": 0,
-       "value": 0,
+       "points": 1,
+       "value": 13,
        "stat": "minutes"
+      },
+      {
+       "name": "Yellow cards",
+       "points": -1,
+       "value": 1,
+       "stat": "yellow_cards"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 0,
+    "minutes": 13,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -20918,24 +21008,24 @@
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
-    "yellow_cards": 0,
+    "yellow_cards": 1,
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": 3,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 0,
-    "expected_goals": 0.0,
+    "expected_goals": 0.02,
     "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.0,
+    "expected_goal_involvements": 0.02,
+    "expected_goals_conceded": 0.16,
     "clearances_blocks_interceptions": 0,
-    "recoveries": 0,
-    "tackles": 0,
-    "defensive_contribution": 0,
+    "recoveries": 1,
+    "tackles": 1,
+    "defensive_contribution": 2,
     "total_points": 0,
     "in_dreamteam": false
    }
@@ -25041,8 +25131,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 62,
        "stat": "minutes"
       }
      ],
@@ -25050,11 +25140,11 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 62,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
-    "goals_conceded": 1,
+    "goals_conceded": 4,
     "own_goals": 0,
     "penalties_saved": 0,
     "penalties_missed": 0,
@@ -25062,7 +25152,7 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 7,
+    "bps": 10,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
@@ -25071,12 +25161,12 @@
     "expected_goals": 0.0,
     "expected_assists": 0.01,
     "expected_goal_involvements": 0.01,
-    "expected_goals_conceded": 0.18,
+    "expected_goals_conceded": 0.76,
     "clearances_blocks_interceptions": 0,
     "recoveries": 3,
     "tackles": 1,
     "defensive_contribution": 4,
-    "total_points": 1,
+    "total_points": 2,
     "in_dreamteam": false
    }
   },
@@ -25446,8 +25536,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 0,
-       "value": 0,
+       "points": 1,
+       "value": 14,
        "stat": "minutes"
       }
      ],
@@ -25455,7 +25545,7 @@
     ]
    ],
    "stats": {
-    "minutes": 0,
+    "minutes": 14,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -25467,21 +25557,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": 5,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 0,
-    "expected_goals": 0.0,
-    "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.0,
-    "clearances_blocks_interceptions": 0,
-    "recoveries": 0,
+    "expected_goals": 0.05,
+    "expected_assists": 0.01,
+    "expected_goal_involvements": 0.06,
+    "expected_goals_conceded": 0.16,
+    "clearances_blocks_interceptions": 1,
+    "recoveries": 1,
     "tackles": 0,
-    "defensive_contribution": 0,
-    "total_points": 0,
+    "defensive_contribution": 2,
+    "total_points": 1,
     "in_dreamteam": false
    }
   },
@@ -25491,8 +25581,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 90,
        "stat": "minutes"
       }
      ],
@@ -25500,7 +25590,7 @@
     ]
    ],
    "stats": {
-    "minutes": 45,
+    "minutes": 90,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -25510,9 +25600,9 @@
     "penalties_missed": 0,
     "yellow_cards": 0,
     "red_cards": 0,
-    "saves": 1,
+    "saves": 2,
     "bonus": 0,
-    "bps": 6,
+    "bps": 12,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
@@ -25521,13 +25611,13 @@
     "expected_goals": 0.0,
     "expected_assists": 0.0,
     "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.71,
-    "clearances_blocks_interceptions": 0,
-    "recoveries": 9,
+    "expected_goals_conceded": 1.51,
+    "clearances_blocks_interceptions": 1,
+    "recoveries": 12,
     "tackles": 0,
     "defensive_contribution": 0,
-    "total_points": 1,
-    "in_dreamteam": false
+    "total_points": 2,
+    "in_dreamteam": true
    }
   },
   "567": {
@@ -27921,8 +28011,8 @@
      [
       {
        "name": "Minutes played",
-       "points": 0,
-       "value": 0,
+       "points": 1,
+       "value": 27,
        "stat": "minutes"
       }
      ],
@@ -27930,7 +28020,7 @@
     ]
    ],
    "stats": {
-    "minutes": 0,
+    "minutes": 27,
     "goals_scored": 0,
     "assists": 0,
     "clean_sheets": 0,
@@ -27942,21 +28032,21 @@
     "red_cards": 0,
     "saves": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": 3,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 0,
-    "expected_goals": 0.0,
+    "expected_goals": 0.04,
     "expected_assists": 0.0,
-    "expected_goal_involvements": 0.0,
-    "expected_goals_conceded": 0.0,
+    "expected_goal_involvements": 0.04,
+    "expected_goals_conceded": 0.58,
     "clearances_blocks_interceptions": 0,
-    "recoveries": 0,
-    "tackles": 0,
-    "defensive_contribution": 0,
-    "total_points": 0,
+    "recoveries": 1,
+    "tackles": 1,
+    "defensive_contribution": 1,
+    "total_points": 1,
     "in_dreamteam": false
    }
   },
@@ -29226,17 +29316,29 @@
      [
       {
        "name": "Minutes played",
-       "points": 1,
-       "value": 45,
+       "points": 2,
+       "value": 76,
        "stat": "minutes"
+      },
+      {
+       "name": "Goals scored",
+       "points": 4,
+       "value": 1,
+       "stat": "goals_scored"
+      },
+      {
+       "name": "Bonus",
+       "points": 1,
+       "value": 1,
+       "stat": "bonus"
       }
      ],
      153
     ]
    ],
    "stats": {
-    "minutes": 45,
-    "goals_scored": 0,
+    "minutes": 76,
+    "goals_scored": 1,
     "assists": 0,
     "clean_sheets": 0,
     "goals_conceded": 1,
@@ -29246,23 +29348,23 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 0,
-    "bonus": 0,
-    "bps": 0,
+    "bonus": 1,
+    "bps": 31,
     "influence": 0.0,
     "creativity": 0.0,
     "threat": 0.0,
     "ict_index": 0.0,
     "starts": 1,
-    "expected_goals": 0.05,
-    "expected_assists": 0.01,
-    "expected_goal_involvements": 0.06,
-    "expected_goals_conceded": 0.71,
+    "expected_goals": 0.19,
+    "expected_assists": 0.03,
+    "expected_goal_involvements": 0.22,
+    "expected_goals_conceded": 1.35,
     "clearances_blocks_interceptions": 1,
-    "recoveries": 0,
+    "recoveries": 4,
     "tackles": 0,
-    "defensive_contribution": 1,
-    "total_points": 1,
-    "in_dreamteam": false
+    "defensive_contribution": 5,
+    "total_points": 7,
+    "in_dreamteam": true
    }
   },
   "650": {
@@ -30812,6 +30914,14 @@
      "a": [
       {
        "element": 453,
+       "value": 2
+      },
+      {
+       "element": 458,
+       "value": 1
+      },
+      {
+       "element": 649,
        "value": 1
       }
      ]
@@ -30827,6 +30937,18 @@
      "a": [
       {
        "element": 449,
+       "value": 1
+      },
+      {
+       "element": 453,
+       "value": 1
+      },
+      {
+       "element": 456,
+       "value": 1
+      },
+      {
+       "element": 457,
        "value": 1
       }
      ]
@@ -30851,7 +30973,19 @@
      "h": [],
      "a": [
       {
+       "element": 405,
+       "value": 1
+      },
+      {
+       "element": 456,
+       "value": 1
+      },
+      {
        "element": 458,
+       "value": 1
+      },
+      {
+       "element": 464,
        "value": 1
       }
      ]
@@ -30870,6 +31004,10 @@
      "s": "saves",
      "h": [
       {
+       "element": 83,
+       "value": 5
+      },
+      {
        "element": 82,
        "value": 1
       }
@@ -30877,25 +31015,24 @@
      "a": [
       {
        "element": 566,
-       "value": 1
+       "value": 2
       }
      ]
     },
     {
      "s": "bonus",
-     "h": [
-      {
-       "element": 95,
-       "value": 3
-      }
-     ],
+     "h": [],
      "a": [
       {
        "element": 453,
+       "value": 3
+      },
+      {
+       "element": 456,
        "value": 2
       },
       {
-       "element": 449,
+       "element": 649,
        "value": 1
       }
      ]
@@ -30905,89 +31042,129 @@
      "h": [
       {
        "element": 95,
-       "value": 27
+       "value": 30
       },
       {
        "element": 106,
-       "value": 11
+       "value": 13
       },
       {
        "element": 86,
-       "value": 7
+       "value": 12
+      },
+      {
+       "element": 98,
+       "value": 12
+      },
+      {
+       "element": 105,
+       "value": 12
+      },
+      {
+       "element": 102,
+       "value": 10
       },
       {
        "element": 556,
-       "value": 7
+       "value": 10
       },
       {
        "element": 96,
        "value": 5
       },
       {
-       "element": 105,
+       "element": 97,
+       "value": 5
+      },
+      {
+       "element": 94,
        "value": 4
       },
       {
-       "element": 87,
+       "element": 620,
        "value": 3
       },
       {
-       "element": 88,
-       "value": 2
+       "element": 87,
+       "value": 1
       },
       {
-       "element": 98,
-       "value": 2
+       "element": 88,
+       "value": 1
       },
       {
        "element": 83,
        "value": -1
       },
       {
-       "element": 82,
+       "element": 85,
        "value": -8
+      },
+      {
+       "element": 82,
+       "value": -20
       }
      ],
      "a": [
       {
        "element": 453,
-       "value": 24
-      },
-      {
-       "element": 449,
-       "value": 14
+       "value": 68
       },
       {
        "element": 456,
-       "value": 8
+       "value": 33
       },
       {
-       "element": 457,
-       "value": 7
+       "element": 649,
+       "value": 31
       },
       {
        "element": 458,
-       "value": 6
+       "value": 30
       },
       {
-       "element": 566,
-       "value": 6
+       "element": 449,
+       "value": 25
+      },
+      {
+       "element": 457,
+       "value": 24
       },
       {
        "element": 459,
-       "value": 5
+       "value": 16
+      },
+      {
+       "element": 566,
+       "value": 12
       },
       {
        "element": 405,
-       "value": 4
+       "value": 10
       },
       {
-       "element": 448,
-       "value": 2
+       "element": 447,
+       "value": 9
       },
       {
        "element": 445,
-       "value": -2
+       "value": 7
+      },
+      {
+       "element": 565,
+       "value": 5
+      },
+      {
+       "element": 448,
+       "value": 3
+      },
+      {
+       "element": 454,
+       "value": 3
+      },
+      {
+       "element": 464,
+       "value": 3
       }
      ]
     },
@@ -30996,11 +31173,27 @@
      "h": [
       {
        "element": 87,
-       "value": 5
+       "value": 12
+      },
+      {
+       "element": 98,
+       "value": 8
+      },
+      {
+       "element": 105,
+       "value": 8
+      },
+      {
+       "element": 88,
+       "value": 7
       },
       {
        "element": 95,
-       "value": 5
+       "value": 6
+      },
+      {
+       "element": 102,
+       "value": 6
       },
       {
        "element": 96,
@@ -31011,69 +31204,89 @@
        "value": 4
       },
       {
+       "element": 86,
+       "value": 4
+      },
+      {
        "element": 556,
        "value": 4
       },
       {
-       "element": 86,
-       "value": 3
-      },
-      {
-       "element": 88,
-       "value": 3
-      },
-      {
-       "element": 98,
-       "value": 3
-      },
-      {
-       "element": 105,
-       "value": 3
-      },
-      {
        "element": 106,
        "value": 2
+      },
+      {
+       "element": 94,
+       "value": 1
+      },
+      {
+       "element": 97,
+       "value": 1
+      },
+      {
+       "element": 620,
+       "value": 1
       }
      ],
      "a": [
       {
        "element": 448,
-       "value": 10
-      },
-      {
-       "element": 405,
-       "value": 6
+       "value": 14
       },
       {
        "element": 459,
-       "value": 6
+       "value": 12
       },
       {
        "element": 449,
-       "value": 5
+       "value": 11
+      },
+      {
+       "element": 405,
+       "value": 10
       },
       {
        "element": 456,
-       "value": 5
-      },
-      {
-       "element": 458,
-       "value": 4
-      },
-      {
-       "element": 445,
-       "value": 3
+       "value": 10
       },
       {
        "element": 453,
-       "value": 3
+       "value": 7
+      },
+      {
+       "element": 458,
+       "value": 7
+      },
+      {
+       "element": 445,
+       "value": 6
       },
       {
        "element": 457,
-       "value": 3
+       "value": 6
+      },
+      {
+       "element": 447,
+       "value": 5
       },
       {
        "element": 649,
+       "value": 5
+      },
+      {
+       "element": 460,
+       "value": 2
+      },
+      {
+       "element": 464,
+       "value": 2
+      },
+      {
+       "element": 565,
+       "value": 2
+      },
+      {
+       "element": 454,
        "value": 1
       }
      ]
@@ -31081,11 +31294,11 @@
    ],
    "code": 2645347,
    "finished": false,
-   "finished_provisional": false,
+   "finished_provisional": true,
    "kickoff_time": "2026-12-19T12:30:00Z",
    "minutes": 0,
    "provisional_start_time": false,
-   "team_a_score": 1,
+   "team_a_score": 4,
    "team_h_score": 1,
    "pulse_id": 0,
    "event": 16,
