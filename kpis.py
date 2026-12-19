@@ -456,10 +456,13 @@ def release_breach_history(managers, players, load_fn, gw):
     whether fielded or just left on the bench (detect_breaches' "Still in
     XI" and "On bench" statuses).
 
-    Returns {g: [breach, ...]} for every gameweek transition from 2 to gw
-    (same shape detect_breaches() has always returned), so the entry for
-    gw itself is the current Wall of Shame and illegal_player_breaches()
-    can turn any week's list into an automatic forfeit.
+    Returns ({g: [breach, ...]}, outstanding) -- the per-week map for
+    every gameweek transition from 2 to gw (same shape detect_breaches()
+    has always returned, so the entry for gw itself is the current Wall
+    of Shame and illegal_player_breaches() can turn any week's list into
+    an automatic forfeit), plus the release rows still unresolved as of
+    gw's squads -- whoever still owes one of these going into gw + 1, on
+    top of whatever gw's own highest scorer mandates fresh.
     """
     outstanding = []
     by_week = {}
@@ -478,7 +481,7 @@ def release_breach_history(managers, players, load_fn, gw):
         by_week[g] = breaches
         still_owed = {(b["manager"], b["release"]) for b in breaches}
         outstanding = [row for row in outstanding if (row["manager"], row["release"]) in still_owed]
-    return by_week
+    return by_week, outstanding
 
 
 def illegal_player_breaches(managers, history):
@@ -1937,7 +1940,7 @@ def main():
             }
 
     squads = build_squads(managers, squads_raw, live, players)
-    release_history = release_breach_history(managers, players, load, gw)
+    release_history, outstanding_releases = release_breach_history(managers, players, load, gw)
     illegal_breaches = illegal_player_breaches(managers, release_history)
     results = build_results(details, gw, managers, squads, live, illegal_breaches)
     schedule = build_schedule(bootstrap, live, gw)
@@ -1946,6 +1949,24 @@ def main():
     if not releases:
         releases = manual_releases(gw, managers, results_by_entry, players)
         source = "manual" if releases else "none"
+    release_efficiency = sorted(releases, key=lambda r: r["cost_pct"])
+
+    # Anyone still carrying an unresolved mandate from an earlier week owes
+    # it on top of whatever gw's own highest scorer mandates fresh -- the
+    # release ledger only ever showed this week's new name, so a repeat
+    # offender's older debt silently dropped off the page the moment a new
+    # mandate (or none) took its place. Appended for display only, on a
+    # copy -- `releases` itself still gets written to disk as gw's own
+    # fresh mandate alone, since that's the record future weeks' carry-
+    # forward reads back as "newly owed this week".
+    display_releases = list(releases)
+    already_listed = {(r["league_entry"], r["release"]) for r in display_releases}
+    for row in outstanding_releases:
+        key = (row["league_entry"], row["release"])
+        if key not in already_listed:
+            display_releases.append(row)
+            already_listed.add(key)
+    display_releases.sort(key=lambda r: -r["release_points"])
 
     totw_squads = build_squads(managers, totw_squads_raw, totw_live, players) if totw_squads_raw and totw_live else {}
     team_of_week = build_team_of_week(managers, totw_squads)
@@ -2010,8 +2031,8 @@ def main():
         "results": results,
         "schedule": schedule,
         "squads": {str(k): v for k, v in squads.items()},
-        "releases": releases,
-        "release_efficiency": sorted(releases, key=lambda r: r["cost_pct"]),
+        "releases": display_releases,
+        "release_efficiency": release_efficiency,
         "breaches": release_history.get(gw, []),
         "standings": standings,
         "next_fixtures": build_next_fixtures(details, managers, gw),
