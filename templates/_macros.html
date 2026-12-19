@@ -64,6 +64,14 @@
 </div>
 {%- endmacro %}
 
+{% macro release_item(item) -%}
+{% if item.tie %}{% for p in item.tie %}<div class="transfer-player">{{ player_photo(p.photo, 'ph--player', p.club) }}<span>{{ p.name }}</span></div>{% if not loop.last %}<div class="tie-or">or</div>{% endif %}{% endfor %}{% else %}<div class="transfer-player">{{ player_photo(item.release_photo, 'ph--player', item.release_club) }}<span>{{ item.release }}</span></div>{% endif %}{% if item.overdue %}<div class="flag" title="Still owed from the GW{{ item.required_before }} mandate -- on top of whatever's mandated fresh this week, not instead of it.">Overdue since GW{{ item.required_before }}</div>{% endif %}
+{%- endmacro %}
+
 {% macro release_cell(r) -%}
-{% if r.tie %}{% for p in r.tie %}<div class="transfer-player">{{ player_photo(p.photo, 'ph--player', p.club) }}<span>{{ p.name }}</span></div>{% if not loop.last %}<div class="tie-or">or</div>{% endif %}{% endfor %}{% else %}<div class="transfer-player">{{ player_photo(r.release_photo, 'ph--player', r.release_club) }}<span>{{ r.release }}</span></div>{% endif %}{% if r.overdue %}<div class="flag" title="Still owed from the GW{{ r.required_before }} mandate -- on top of whatever's mandated fresh this week, not instead of it.">Overdue since GW{{ r.required_before }}</div>{% endif %}
+{% if r.release_entries %}{% for item in r.release_entries %}{{ release_item(item) }}{% endfor %}{% else %}{{ release_item(r) }}{% endif %}
+{%- endmacro %}
+
+{% macro release_points_cell(r) -%}
+{% if r.release_entries %}{% for item in r.release_entries %}<div>{{ item.release_points }}</div>{% endfor %}{% else %}{{ r.release_points }}{% endif %}
 {%- endmacro %}

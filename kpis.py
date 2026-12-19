@@ -1960,17 +1960,35 @@ def main():
     # it on top of whatever gw's own highest scorer mandates fresh -- the
     # release ledger only ever showed this week's new name, so a repeat
     # offender's older debt silently dropped off the page the moment a new
-    # mandate (or none) took its place. Appended for display only, on a
-    # copy -- `releases` itself still gets written to disk as gw's own
-    # fresh mandate alone, since that's the record future weeks' carry-
-    # forward reads back as "newly owed this week".
-    display_releases = list(releases)
-    already_listed = {(r["league_entry"], r["release"]) for r in display_releases}
+    # mandate (or none) took its place. For display only, grouped under one
+    # row per manager rather than looking like two unrelated entries --
+    # `releases` itself still gets written to disk as gw's own fresh
+    # mandate alone, since that's the record future weeks' carry-forward
+    # reads back as "newly owed this week".
+    by_entry = {}
+    already_listed = set()
+    for row in releases:
+        by_entry.setdefault(row["league_entry"], []).append(dict(row))
+        already_listed.add((row["league_entry"], row["release"]))
     for row in outstanding_releases:
         key = (row["league_entry"], row["release"])
         if key not in already_listed:
-            display_releases.append(dict(row, overdue=True))
+            by_entry.setdefault(row["league_entry"], []).append(dict(row, overdue=True))
             already_listed.add(key)
+
+    display_releases = []
+    for le, rows in by_entry.items():
+        if len(rows) == 1:
+            display_releases.append(rows[0])
+            continue
+        rows.sort(key=lambda r: not r.get("overdue", False))  # overdue obligations first
+        display_releases.append({
+            "league_entry": le,
+            "manager": rows[0]["manager"],
+            "team": rows[0]["team"],
+            "release_entries": rows,
+            "release_points": max(r["release_points"] for r in rows),
+        })
     display_releases.sort(key=lambda r: -r["release_points"])
 
     totw_squads = build_squads(managers, totw_squads_raw, totw_live, players) if totw_squads_raw and totw_live else {}
