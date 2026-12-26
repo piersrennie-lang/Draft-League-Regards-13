@@ -6,7 +6,7 @@
   "gameweek": 17,
   "next_gameweek": 18,
   "gw_fully_over": false,
-  "fetched_at": "2026-12-26T21:39:24Z",
+  "fetched_at": "2026-12-26T22:39:38Z",
   "transaction_mode": "waivers",
   "scoring": "h"
  },
@@ -127,7 +127,7 @@
    "away": 209435,
    "home_name": "Matthew Lees",
    "away_name": "Nic Rubin",
-   "home_points": 28,
+   "home_points": 30,
    "away_points": 43,
    "home_remaining": 3,
    "away_remaining": 4,
@@ -932,7 +932,7 @@
      "club": "NEW",
      "team_id": 17,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p470551.png",
-     "points": 1
+     "points": 2
     },
     {
      "element": 61,
@@ -950,11 +950,11 @@
      "club": "NEW",
      "team_id": 17,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p538207.png",
-     "points": 0
+     "points": 1
     }
    ],
    "xi_points": 42,
-   "bench_points": 5,
+   "bench_points": 7,
    "best_bench": {
     "element": 599,
     "name": "Elvedi",
@@ -965,7 +965,7 @@
     "points": 3
    },
    "blanks": 5,
-   "wasted": 5
+   "wasted": 7
   },
   "242301": {
    "effective_xi": [
@@ -1804,7 +1804,7 @@
      "club": "MCI",
      "team_id": 15,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p215379.png",
-     "points": 2
+     "points": 4
     },
     {
      "element": 400,
@@ -1852,7 +1852,7 @@
      "points": 1
     }
    ],
-   "effective_xi_points": 28,
+   "effective_xi_points": 30,
    "autosubs": [
     {
      "player_out": 34,
@@ -1891,21 +1891,21 @@
      "points": 6
     },
     {
-     "element": 393,
-     "name": "Khusanov",
-     "pos": "DEF",
-     "club": "MCI",
-     "team_id": 15,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p578153.png",
-     "points": 2
-    },
-    {
      "element": 481,
      "name": "Anderson",
      "pos": "MID",
      "club": "MCI",
      "team_id": 15,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p215379.png",
+     "points": 4
+    },
+    {
+     "element": 393,
+     "name": "Khusanov",
+     "pos": "DEF",
+     "club": "MCI",
+     "team_id": 15,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p578153.png",
      "points": 2
     },
     {
@@ -2001,7 +2001,7 @@
      "points": 0
     }
    ],
-   "xi_points": 27,
+   "xi_points": 29,
    "bench_points": 4,
    "best_bench": {
     "element": 57,
@@ -2913,8 +2913,8 @@
     "Reinildo",
     "F.Kad\u0131o\u011flu"
    ],
-   "score": 27,
-   "cost_pct": 29.6,
+   "score": 29,
+   "cost_pct": 27.6,
    "h2h": null
   },
   {
@@ -2998,8 +2998,8 @@
     "Reinildo",
     "F.Kad\u0131o\u011flu"
    ],
-   "score": 27,
-   "cost_pct": 29.6,
+   "score": 29,
+   "cost_pct": 27.6,
    "h2h": null
   },
   {
@@ -3141,10 +3141,10 @@
    "d": 0,
    "l": 4,
    "for": 722,
-   "against": 663,
+   "against": 665,
    "played": 17,
    "points": 39,
-   "diff": 59,
+   "diff": 57,
    "history": [
     {
      "event": 1,
@@ -3262,7 +3262,7 @@
     {
      "event": 17,
      "pts": 43,
-     "against": 28,
+     "against": 30,
      "opp": 255427,
      "result": "W"
     }
@@ -3827,11 +3827,11 @@
    "w": 9,
    "d": 0,
    "l": 8,
-   "for": 699,
+   "for": 701,
    "against": 658,
    "played": 17,
    "points": 27,
-   "diff": 41,
+   "diff": 43,
    "history": [
     {
      "event": 1,
@@ -3948,7 +3948,7 @@
     },
     {
      "event": 17,
-     "pts": 28,
+     "pts": 30,
      "against": 43,
      "opp": 209435,
      "result": "L"
@@ -5303,6 +5303,22 @@
   "gameweek": 17,
   "best_transfers": [
    {
+    "manager": "Matthew Xenakis",
+    "out_name": "O'Reilly",
+    "out_club": "MCI",
+    "out_points": 1,
+    "out_team_id": 15,
+    "out_pos": "DEF",
+    "in_name": "Maatsen",
+    "in_club": "AVL",
+    "in_points": 6,
+    "in_team_id": 2,
+    "in_pos": "DEF",
+    "diff": 5,
+    "guessed": false,
+    "gain": 5
+   },
+   {
     "manager": "Mattato Alcock",
     "out_name": "Enciso",
     "out_club": "IPS",
@@ -5367,6 +5383,38 @@
     "diff": -1,
     "guessed": false,
     "loss": 1
+   },
+   {
+    "manager": "Mattato Alcock",
+    "out_name": "Rayan",
+    "out_club": "BOU",
+    "out_points": 2,
+    "out_team_id": 3,
+    "out_pos": "MID",
+    "in_name": "Ndiaye",
+    "in_club": "MCI",
+    "in_points": 1,
+    "in_team_id": 15,
+    "in_pos": "MID",
+    "diff": -1,
+    "guessed": false,
+    "loss": 1
+   },
+   {
+    "manager": "Matthew Lees",
+    "out_name": "Smith",
+    "out_club": "BOU",
+    "out_points": 2,
+    "out_team_id": 3,
+    "out_pos": "DEF",
+    "in_name": "Hall",
+    "in_club": "NEW",
+    "in_points": 1,
+    "in_team_id": 17,
+    "in_pos": "DEF",
+    "diff": -1,
+    "guessed": false,
+    "loss": 1
    }
   ]
  },
@@ -5374,29 +5422,29 @@
   "gameweek": 17,
   "top": [
    {
+    "manager": "Matthew Xenakis",
+    "points": 44,
+    "transfer_points": 4
+   },
+   {
     "manager": "Nic Rubin",
     "points": 43,
     "transfer_points": 0
    },
    {
-    "manager": "Matthew Xenakis",
-    "points": 39,
-    "transfer_points": -1
-   },
-   {
     "manager": "Matthew Lees",
-    "points": 28,
-    "transfer_points": 0
-   },
-   {
-    "manager": "Mattato Alcock",
-    "points": 26,
-    "transfer_points": 1
+    "points": 29,
+    "transfer_points": -1
    },
    {
     "manager": "Mark Stone",
     "points": 26,
     "transfer_points": -1
+   },
+   {
+    "manager": "Mattato Alcock",
+    "points": 25,
+    "transfer_points": 0
    }
   ],
   "worst": [
@@ -5432,33 +5480,33 @@
    "block_start": 17,
    "block_end": 20,
    "is_final": false,
-   "manager": "Nic Rubin",
-   "points": 43,
+   "manager": "Matthew Xenakis",
+   "points": 44,
    "standings": [
+    {
+     "manager": "Matthew Xenakis",
+     "points": 44,
+     "transfer_points": 4
+    },
     {
      "manager": "Nic Rubin",
      "points": 43,
      "transfer_points": 0
     },
     {
-     "manager": "Matthew Xenakis",
-     "points": 39,
-     "transfer_points": -1
-    },
-    {
      "manager": "Matthew Lees",
-     "points": 28,
-     "transfer_points": 0
-    },
-    {
-     "manager": "Mattato Alcock",
-     "points": 26,
-     "transfer_points": 1
+     "points": 29,
+     "transfer_points": -1
     },
     {
      "manager": "Mark Stone",
      "points": 26,
      "transfer_points": -1
+    },
+    {
+     "manager": "Mattato Alcock",
+     "points": 25,
+     "transfer_points": 0
     },
     {
      "manager": "Brad Hill",
@@ -5495,13 +5543,13 @@
    },
    {
     "manager": "Matthew Lees",
-    "points": 746,
-    "transfer_points": 47
+    "points": 747,
+    "transfer_points": 46
    },
    {
     "manager": "Mattato Alcock",
-    "points": 730,
-    "transfer_points": 34
+    "points": 729,
+    "transfer_points": 33
    },
    {
     "manager": "Nic Rubin",
@@ -5510,8 +5558,8 @@
    },
    {
     "manager": "Matthew Xenakis",
-    "points": 664,
-    "transfer_points": -5
+    "points": 669,
+    "transfer_points": 0
    },
    {
     "manager": "Mark Stone",
@@ -12165,8 +12213,8 @@
      "gameweek": 17,
      "opponent": "Matthew Lees",
      "points": 43,
-     "against": 28,
-     "margin": 15,
+     "against": 30,
+     "margin": 13,
      "result": "W"
     },
     {
@@ -12302,7 +12350,7 @@
     "gameweek": 17,
     "opponent": "Matthew Lees",
     "points": 43,
-    "against": 28,
+    "against": 30,
     "started": true,
     "live": true
    },
@@ -17323,9 +17371,33 @@
     },
     {
      "gameweek": 17,
+     "name": "Donnarumma",
+     "club": "MCI",
+     "points": 3
+    },
+    {
+     "gameweek": 17,
+     "name": "Gvardiol",
+     "club": "MCI",
+     "points": 5
+    },
+    {
+     "gameweek": 17,
+     "name": "R\u00faben",
+     "club": "MCI",
+     "points": 2
+    },
+    {
+     "gameweek": 17,
      "name": "Mukiele",
      "club": "SUN",
      "points": 6
+    },
+    {
+     "gameweek": 17,
+     "name": "Semenyo",
+     "club": "MCI",
+     "points": 2
     },
     {
      "gameweek": 17,
@@ -17338,6 +17410,12 @@
      "name": "Tonali",
      "club": "TOT",
      "points": 2
+    },
+    {
+     "gameweek": 17,
+     "name": "Ndiaye",
+     "club": "MCI",
+     "points": 1
     },
     {
      "gameweek": 17,
@@ -17854,6 +17932,22 @@
      "diff": 1,
      "guessed": false,
      "gameweek": 17
+    },
+    {
+     "manager": "Mattato Alcock",
+     "out_name": "Rayan",
+     "out_club": "BOU",
+     "out_points": 2,
+     "out_team_id": 3,
+     "out_pos": "MID",
+     "in_name": "Ndiaye",
+     "in_club": "MCI",
+     "in_points": 1,
+     "in_team_id": 15,
+     "in_pos": "MID",
+     "diff": -1,
+     "guessed": false,
+     "gameweek": 17
     }
    ],
    "transfer_blocks": [
@@ -17874,6 +17968,22 @@
        "in_team_id": 19,
        "in_pos": "MID",
        "diff": 1,
+       "guessed": false,
+       "gameweek": 17
+      },
+      {
+       "manager": "Mattato Alcock",
+       "out_name": "Rayan",
+       "out_club": "BOU",
+       "out_points": 2,
+       "out_team_id": 3,
+       "out_pos": "MID",
+       "in_name": "Ndiaye",
+       "in_club": "MCI",
+       "in_points": 1,
+       "in_team_id": 15,
+       "in_pos": "MID",
+       "diff": -1,
        "guessed": false,
        "gameweek": 17
       }
@@ -20419,8 +20529,20 @@
     },
     {
      "gameweek": 17,
+     "name": "Enzo",
+     "club": "MCI",
+     "points": 2
+    },
+    {
+     "gameweek": 17,
      "name": "Dewsbury-Hall",
      "club": "EVE",
+     "points": 2
+    },
+    {
+     "gameweek": 17,
+     "name": "Fernandez-Pardo",
+     "club": "NEW",
      "points": 2
     },
     {
@@ -23981,6 +24103,12 @@
     },
     {
      "gameweek": 17,
+     "name": "Gu\u00e9hi",
+     "club": "MCI",
+     "points": 2
+    },
+    {
+     "gameweek": 17,
      "name": "Wilson",
      "club": "LEE",
      "points": 2
@@ -24008,6 +24136,12 @@
      "name": "Evanilson",
      "club": "BOU",
      "points": 1
+    },
+    {
+     "gameweek": 17,
+     "name": "Haaland",
+     "club": "MCI",
+     "points": 12
     }
    ],
    "most_beaten": {
@@ -24117,19 +24251,19 @@
     },
     {
      "manager": "Matthew Xenakis",
-     "out_name": "Flemming",
-     "out_club": "IPS",
-     "out_points": 2,
-     "out_team_id": 12,
-     "out_pos": "FWD",
-     "in_name": "Evanilson",
-     "in_club": "BOU",
+     "out_name": "O'Reilly",
+     "out_club": "MCI",
+     "out_points": 1,
+     "out_team_id": 15,
+     "out_pos": "DEF",
+     "in_name": "Maatsen",
+     "in_club": "AVL",
      "in_points": 6,
-     "in_team_id": 3,
-     "in_pos": "FWD",
-     "diff": 4,
+     "in_team_id": 2,
+     "in_pos": "DEF",
+     "diff": 5,
      "guessed": false,
-     "gameweek": 11
+     "gameweek": 17
     }
    ],
    "worst_transfers": [
@@ -24585,6 +24719,22 @@
     },
     {
      "manager": "Matthew Xenakis",
+     "out_name": "O'Reilly",
+     "out_club": "MCI",
+     "out_points": 1,
+     "out_team_id": 15,
+     "out_pos": "DEF",
+     "in_name": "Maatsen",
+     "in_club": "AVL",
+     "in_points": 6,
+     "in_team_id": 2,
+     "in_pos": "DEF",
+     "diff": 5,
+     "guessed": false,
+     "gameweek": 17
+    },
+    {
+     "manager": "Matthew Xenakis",
      "out_name": "Kostoulas",
      "out_club": "BHA",
      "out_points": 11,
@@ -24607,6 +24757,22 @@
      "swaps": [
       {
        "manager": "Matthew Xenakis",
+       "out_name": "Barnes",
+       "out_club": "NEW",
+       "out_points": 2,
+       "out_team_id": 17,
+       "out_pos": "MID",
+       "in_name": "Wilson",
+       "in_club": "LEE",
+       "in_points": 2,
+       "in_team_id": 13,
+       "in_pos": "MID",
+       "diff": 0,
+       "guessed": false,
+       "gameweek": 17
+      },
+      {
+       "manager": "Matthew Xenakis",
        "out_name": "Munoz",
        "out_club": "LIV",
        "out_points": 2,
@@ -24618,6 +24784,22 @@
        "in_team_id": 4,
        "in_pos": "MID",
        "diff": 1,
+       "guessed": false,
+       "gameweek": 17
+      },
+      {
+       "manager": "Matthew Xenakis",
+       "out_name": "O'Reilly",
+       "out_club": "MCI",
+       "out_points": 1,
+       "out_team_id": 15,
+       "out_pos": "DEF",
+       "in_name": "Maatsen",
+       "in_club": "AVL",
+       "in_points": 6,
+       "in_team_id": 2,
+       "in_pos": "DEF",
+       "diff": 5,
        "guessed": false,
        "gameweek": 17
       },
@@ -26002,9 +26184,9 @@
     {
      "gameweek": 17,
      "opponent": "Nic Rubin",
-     "points": 28,
+     "points": 30,
      "against": 43,
-     "margin": -15,
+     "margin": -13,
      "result": "L"
     },
     {
@@ -26139,7 +26321,7 @@
    "current_fixture": {
     "gameweek": 17,
     "opponent": "Nic Rubin",
-    "points": 28,
+    "points": 30,
     "against": 43,
     "started": true,
     "live": true
@@ -26308,9 +26490,9 @@
     {
      "gameweek": 17,
      "opponent": "Nic Rubin",
-     "points": 28,
+     "points": 30,
      "against": 43,
-     "margin": -15,
+     "margin": -13,
      "result": "L"
     },
     {
@@ -27397,6 +27579,12 @@
     },
     {
      "gameweek": 17,
+     "name": "Khusanov",
+     "club": "MCI",
+     "points": 2
+    },
+    {
+     "gameweek": 17,
      "name": "Reinildo",
      "club": "SUN",
      "points": 6
@@ -27409,6 +27597,18 @@
     },
     {
      "gameweek": 17,
+     "name": "Anderson",
+     "club": "MCI",
+     "points": 4
+    },
+    {
+     "gameweek": 17,
+     "name": "Doku",
+     "club": "MCI",
+     "points": 8
+    },
+    {
+     "gameweek": 17,
      "name": "M.Sangar\u00e9",
      "club": "BRE",
      "points": 1
@@ -27418,6 +27618,12 @@
      "name": "Solanke",
      "club": "TOT",
      "points": 2
+    },
+    {
+     "gameweek": 17,
+     "name": "Hall",
+     "club": "NEW",
+     "points": 1
     }
    ],
    "most_beaten": {
@@ -27606,6 +27812,22 @@
      "diff": -1,
      "guessed": false,
      "gameweek": 12
+    },
+    {
+     "manager": "Matthew Lees",
+     "out_name": "Smith",
+     "out_club": "BOU",
+     "out_points": 2,
+     "out_team_id": 3,
+     "out_pos": "DEF",
+     "in_name": "Hall",
+     "in_club": "NEW",
+     "in_points": 1,
+     "in_team_id": 17,
+     "in_pos": "DEF",
+     "diff": -1,
+     "guessed": false,
+     "gameweek": 17
     }
    ],
    "qualifying_transfers": [
@@ -27864,9 +28086,47 @@
      "diff": 5,
      "guessed": false,
      "gameweek": 14
+    },
+    {
+     "manager": "Matthew Lees",
+     "out_name": "Smith",
+     "out_club": "BOU",
+     "out_points": 2,
+     "out_team_id": 3,
+     "out_pos": "DEF",
+     "in_name": "Hall",
+     "in_club": "NEW",
+     "in_points": 1,
+     "in_team_id": 17,
+     "in_pos": "DEF",
+     "diff": -1,
+     "guessed": false,
+     "gameweek": 17
     }
    ],
    "transfer_blocks": [
+    {
+     "block_start": 17,
+     "block_end": 20,
+     "swaps": [
+      {
+       "manager": "Matthew Lees",
+       "out_name": "Smith",
+       "out_club": "BOU",
+       "out_points": 2,
+       "out_team_id": 3,
+       "out_pos": "DEF",
+       "in_name": "Hall",
+       "in_club": "NEW",
+       "in_points": 1,
+       "in_team_id": 17,
+       "in_pos": "DEF",
+       "diff": -1,
+       "guessed": false,
+       "gameweek": 17
+      }
+     ]
+    },
     {
      "block_start": 13,
      "block_end": 16,
@@ -39734,7 +39994,7 @@
    },
    {
     "manager": "Nic Rubin",
-    "avg_against": 39.0
+    "avg_against": 39.1
    }
   ],
   "unluckiest": [
