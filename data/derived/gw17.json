@@ -6,7 +6,7 @@
   "gameweek": 17,
   "next_gameweek": 18,
   "gw_fully_over": false,
-  "fetched_at": "2026-12-27T15:39:22Z",
+  "fetched_at": "2026-12-27T15:59:35Z",
   "transaction_mode": "waivers",
   "scoring": "h"
  },
@@ -141,7 +141,7 @@
    "away": 208632,
    "home_name": "Michael Lavarack",
    "away_name": "Stefano Babiolakis",
-   "home_points": 17,
+   "home_points": 21,
    "away_points": 28,
    "home_remaining": 4,
    "away_remaining": 4,
@@ -2072,15 +2072,6 @@
      "points": 0
     },
     {
-     "element": 157,
-     "name": "Est\u00eav\u00e3o",
-     "pos": "MID",
-     "club": "CHE",
-     "team_id": 6,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p624773.png",
-     "points": 0
-    },
-    {
      "element": 480,
      "name": "Gibbs-White",
      "pos": "MID",
@@ -2115,13 +2106,27 @@
      "team_id": 6,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p50175.png",
      "points": 1
+    },
+    {
+     "element": 279,
+     "name": "Ajayi",
+     "pos": "DEF",
+     "club": "HUL",
+     "team_id": 11,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p146426.png",
+     "points": 4
     }
    ],
-   "effective_xi_points": 17,
+   "effective_xi_points": 21,
    "autosubs": [
     {
      "player_out": 502,
      "player_in": 136,
+     "reason": "starter_did_not_play"
+    },
+    {
+     "player_out": 157,
+     "player_in": 279,
      "reason": "starter_did_not_play"
     }
    ],
@@ -2859,13 +2864,9 @@
    "release_club": "TOT",
    "release_points": 10,
    "tie": [],
-   "next": "Scott",
-   "next_points": 2,
-   "next_tie": [
-    "Scott",
-    "Calvert-Lewin",
-    "Barry"
-   ],
+   "next": "Ajayi",
+   "next_points": 4,
+   "next_tie": [],
    "score": 16,
    "cost_pct": 62.5,
    "h2h": null
@@ -3133,13 +3134,9 @@
    "release_club": "TOT",
    "release_points": 10,
    "tie": [],
-   "next": "Scott",
-   "next_points": 2,
-   "next_tie": [
-    "Scott",
-    "Calvert-Lewin",
-    "Barry"
-   ],
+   "next": "Ajayi",
+   "next_points": 4,
+   "next_tie": [],
    "score": 16,
    "cost_pct": 62.5,
    "h2h": null
@@ -3980,10 +3977,10 @@
    "d": 1,
    "l": 9,
    "for": 600,
-   "against": 679,
+   "against": 683,
    "played": 17,
    "points": 22,
-   "diff": -79,
+   "diff": -83,
    "history": [
     {
      "event": 1,
@@ -4100,7 +4097,7 @@
     {
      "event": 17,
      "pts": 28,
-     "against": 17,
+     "against": 21,
      "opp": 259835,
      "result": "W"
     }
@@ -4391,11 +4388,11 @@
    "w": 5,
    "d": 0,
    "l": 12,
-   "for": 623,
+   "for": 627,
    "against": 700,
    "played": 17,
    "points": 15,
-   "diff": -77,
+   "diff": -73,
    "history": [
     {
      "event": 1,
@@ -4511,7 +4508,7 @@
     },
     {
      "event": 17,
-     "pts": 17,
+     "pts": 21,
      "against": 28,
      "opp": 208632,
      "result": "L"
@@ -5317,6 +5314,38 @@
   "gameweek": 17,
   "best_transfers": [
    {
+    "manager": "Stefano Babiolakis",
+    "out_name": "Cherki",
+    "out_club": "MCI",
+    "out_points": 0,
+    "out_team_id": 15,
+    "out_pos": "MID",
+    "in_name": "Palmer",
+    "in_club": "CHE",
+    "in_points": 6,
+    "in_team_id": 6,
+    "in_pos": "MID",
+    "diff": 6,
+    "guessed": false,
+    "gain": 6
+   },
+   {
+    "manager": "Piers Rennie",
+    "out_name": "Rushworth",
+    "out_club": "COV",
+    "out_points": 1,
+    "out_team_id": 7,
+    "out_pos": "GKP",
+    "in_name": "Verbruggen",
+    "in_club": "BHA",
+    "in_points": 7,
+    "in_team_id": 5,
+    "in_pos": "GKP",
+    "diff": 6,
+    "guessed": false,
+    "gain": 6
+   },
+   {
     "manager": "Matthew Xenakis",
     "out_name": "O'Reilly",
     "out_club": "MCI",
@@ -5333,39 +5362,55 @@
     "gain": 5
    },
    {
-    "manager": "Mattato Alcock",
-    "out_name": "Enciso",
-    "out_club": "IPS",
+    "manager": "Roscoe Hill",
+    "out_name": "Willock",
+    "out_club": "NEW",
     "out_points": 1,
-    "out_team_id": 12,
+    "out_team_id": 17,
     "out_pos": "MID",
-    "in_name": "Tonali",
-    "in_club": "TOT",
-    "in_points": 2,
-    "in_team_id": 19,
+    "in_name": "Rogers",
+    "in_club": "CHE",
+    "in_points": 5,
+    "in_team_id": 6,
     "in_pos": "MID",
-    "diff": 1,
+    "diff": 4,
     "guessed": false,
-    "gain": 1
+    "gain": 4
    },
    {
-    "manager": "Matthew Xenakis",
-    "out_name": "Munoz",
-    "out_club": "LIV",
-    "out_points": 2,
-    "out_team_id": 14,
-    "out_pos": "MID",
-    "in_name": "Lewis-Potter",
-    "in_club": "BRE",
-    "in_points": 3,
-    "in_team_id": 4,
-    "in_pos": "MID",
-    "diff": 1,
+    "manager": "Mark Stone",
+    "out_name": "Wieffer",
+    "out_club": "BHA",
+    "out_points": 0,
+    "out_team_id": 5,
+    "out_pos": "DEF",
+    "in_name": "Chavarria",
+    "in_club": "CHE",
+    "in_points": 2,
+    "in_team_id": 6,
+    "in_pos": "DEF",
+    "diff": 2,
     "guessed": false,
-    "gain": 1
+    "gain": 2
    }
   ],
   "worst_transfers": [
+   {
+    "manager": "Roscoe Hill",
+    "out_name": "De Cuyper",
+    "out_club": "BHA",
+    "out_points": 10,
+    "out_team_id": 5,
+    "out_pos": "DEF",
+    "in_name": "Thomas",
+    "in_club": "COV",
+    "in_points": 1,
+    "in_team_id": 7,
+    "in_pos": "DEF",
+    "diff": -9,
+    "guessed": false,
+    "loss": 9
+   },
    {
     "manager": "Matthew Xenakis",
     "out_name": "Kostoulas",
@@ -5451,25 +5496,25 @@
     "transfer_points": 4
    },
    {
-    "manager": "Mark Stone",
-    "points": 30,
-    "transfer_points": -1
+    "manager": "Stefano Babiolakis",
+    "points": 34,
+    "transfer_points": 6
    },
    {
-    "manager": "Stefano Babiolakis",
-    "points": 28,
-    "transfer_points": 0
+    "manager": "Mark Stone",
+    "points": 32,
+    "transfer_points": 1
    }
   ],
   "worst": [
    {
-    "manager": "Michael Lavarack",
-    "points": 17,
-    "transfer_points": 0
+    "manager": "Roscoe Hill",
+    "points": 20,
+    "transfer_points": -5
    },
    {
-    "manager": "Piers Rennie",
-    "points": 18,
+    "manager": "Michael Lavarack",
+    "points": 21,
     "transfer_points": 0
    },
    {
@@ -5478,9 +5523,9 @@
     "transfer_points": 0
    },
    {
-    "manager": "Roscoe Hill",
-    "points": 25,
-    "transfer_points": 0
+    "manager": "Piers Rennie",
+    "points": 24,
+    "transfer_points": 6
    },
    {
     "manager": "Mattato Alcock",
@@ -5513,14 +5558,14 @@
      "transfer_points": 4
     },
     {
-     "manager": "Mark Stone",
-     "points": 30,
-     "transfer_points": -1
+     "manager": "Stefano Babiolakis",
+     "points": 34,
+     "transfer_points": 6
     },
     {
-     "manager": "Stefano Babiolakis",
-     "points": 28,
-     "transfer_points": 0
+     "manager": "Mark Stone",
+     "points": 32,
+     "transfer_points": 1
     },
     {
      "manager": "Mattato Alcock",
@@ -5528,9 +5573,9 @@
      "transfer_points": 0
     },
     {
-     "manager": "Roscoe Hill",
-     "points": 25,
-     "transfer_points": 0
+     "manager": "Piers Rennie",
+     "points": 24,
+     "transfer_points": 6
     },
     {
      "manager": "Brad Hill",
@@ -5538,14 +5583,14 @@
      "transfer_points": 0
     },
     {
-     "manager": "Piers Rennie",
-     "points": 18,
+     "manager": "Michael Lavarack",
+     "points": 21,
      "transfer_points": 0
     },
     {
-     "manager": "Michael Lavarack",
-     "points": 17,
-     "transfer_points": 0
+     "manager": "Roscoe Hill",
+     "points": 20,
+     "transfer_points": -5
     }
    ]
   },
@@ -5571,34 +5616,34 @@
     "transfer_points": -9
    },
    {
+    "manager": "Mark Stone",
+    "points": 670,
+    "transfer_points": -11
+   },
+   {
     "manager": "Matthew Xenakis",
     "points": 669,
     "transfer_points": 0
    },
    {
-    "manager": "Mark Stone",
-    "points": 668,
-    "transfer_points": -13
-   },
-   {
     "manager": "Michael Lavarack",
-    "points": 627,
+    "points": 631,
     "transfer_points": 4
    },
    {
-    "manager": "Roscoe Hill",
-    "points": 612,
-    "transfer_points": -35
+    "manager": "Piers Rennie",
+    "points": 613,
+    "transfer_points": -32
    },
    {
-    "manager": "Piers Rennie",
+    "manager": "Roscoe Hill",
     "points": 607,
-    "transfer_points": -38
+    "transfer_points": -40
    },
    {
     "manager": "Stefano Babiolakis",
-    "points": 588,
-    "transfer_points": -12
+    "points": 594,
+    "transfer_points": -6
    }
   ],
   "history": [
@@ -7277,6 +7322,12 @@
     },
     {
      "gameweek": 17,
+     "name": "Caicedo",
+     "club": "CHE",
+     "points": 3
+    },
+    {
+     "gameweek": 17,
      "name": "Flemming",
      "club": "IPS",
      "points": 2
@@ -7353,6 +7404,22 @@
     },
     {
      "manager": "Piers Rennie",
+     "out_name": "Rushworth",
+     "out_club": "COV",
+     "out_points": 1,
+     "out_team_id": 7,
+     "out_pos": "GKP",
+     "in_name": "Verbruggen",
+     "in_club": "BHA",
+     "in_points": 7,
+     "in_team_id": 5,
+     "in_pos": "GKP",
+     "diff": 6,
+     "guessed": false,
+     "gameweek": 17
+    },
+    {
+     "manager": "Piers Rennie",
      "out_name": "Kluivert",
      "out_club": "BOU",
      "out_points": 6,
@@ -7398,22 +7465,6 @@
      "diff": 4,
      "guessed": false,
      "gameweek": 9
-    },
-    {
-     "manager": "Piers Rennie",
-     "out_name": "Rogers",
-     "out_club": "CHE",
-     "out_points": 2,
-     "out_team_id": 6,
-     "out_pos": "MID",
-     "in_name": "Tzolis",
-     "in_club": "ARS",
-     "in_points": 6,
-     "in_team_id": 1,
-     "in_pos": "MID",
-     "diff": 4,
-     "guessed": false,
-     "gameweek": 16
     }
    ],
    "worst_transfers": [
@@ -7866,9 +7917,47 @@
      "diff": 4,
      "guessed": false,
      "gameweek": 16
+    },
+    {
+     "manager": "Piers Rennie",
+     "out_name": "Rushworth",
+     "out_club": "COV",
+     "out_points": 1,
+     "out_team_id": 7,
+     "out_pos": "GKP",
+     "in_name": "Verbruggen",
+     "in_club": "BHA",
+     "in_points": 7,
+     "in_team_id": 5,
+     "in_pos": "GKP",
+     "diff": 6,
+     "guessed": false,
+     "gameweek": 17
     }
    ],
    "transfer_blocks": [
+    {
+     "block_start": 17,
+     "block_end": 20,
+     "swaps": [
+      {
+       "manager": "Piers Rennie",
+       "out_name": "Rushworth",
+       "out_club": "COV",
+       "out_points": 1,
+       "out_team_id": 7,
+       "out_pos": "GKP",
+       "in_name": "Verbruggen",
+       "in_club": "BHA",
+       "in_points": 7,
+       "in_team_id": 5,
+       "in_pos": "GKP",
+       "diff": 6,
+       "guessed": false,
+       "gameweek": 17
+      }
+     ]
+    },
     {
      "block_start": 13,
      "block_end": 16,
@@ -9143,8 +9232,8 @@
      "gameweek": 17,
      "opponent": "Michael Lavarack",
      "points": 28,
-     "against": 17,
-     "margin": 11,
+     "against": 21,
+     "margin": 7,
      "result": "W"
     },
     {
@@ -9280,7 +9369,7 @@
     "gameweek": 17,
     "opponent": "Michael Lavarack",
     "points": 28,
-    "against": 17,
+    "against": 21,
     "started": true,
     "live": true
    },
@@ -9371,11 +9460,11 @@
     }
    ],
    "biggest_win": {
-    "gameweek": 17,
-    "opponent": "Michael Lavarack",
-    "points": 28,
-    "against": 17,
-    "margin": 11,
+    "gameweek": 14,
+    "opponent": "Matthew Lees",
+    "points": 35,
+    "against": 26,
+    "margin": 9,
     "result": "W"
    },
    "biggest_loss": {
@@ -9457,8 +9546,8 @@
      "gameweek": 17,
      "opponent": "Michael Lavarack",
      "points": 28,
-     "against": 17,
-     "margin": 11,
+     "against": 21,
+     "margin": 7,
      "result": "W"
     },
     {
@@ -10561,6 +10650,12 @@
     },
     {
      "gameweek": 17,
+     "name": "Palmer",
+     "club": "CHE",
+     "points": 6
+    },
+    {
+     "gameweek": 17,
      "name": "Slater",
      "club": "HUL",
      "points": 1
@@ -10647,6 +10742,22 @@
     },
     {
      "manager": "Stefano Babiolakis",
+     "out_name": "Cherki",
+     "out_club": "MCI",
+     "out_points": 0,
+     "out_team_id": 15,
+     "out_pos": "MID",
+     "in_name": "Palmer",
+     "in_club": "CHE",
+     "in_points": 6,
+     "in_team_id": 6,
+     "in_pos": "MID",
+     "diff": 6,
+     "guessed": false,
+     "gameweek": 17
+    },
+    {
+     "manager": "Stefano Babiolakis",
      "out_name": "Roefs",
      "out_club": "SUN",
      "out_points": 1,
@@ -10676,22 +10787,6 @@
      "diff": 1,
      "guessed": false,
      "gameweek": 10
-    },
-    {
-     "manager": "Stefano Babiolakis",
-     "out_name": "Thomas",
-     "out_club": "COV",
-     "out_points": 1,
-     "out_team_id": 7,
-     "out_pos": "DEF",
-     "in_name": "Kayode",
-     "in_club": "BRE",
-     "in_points": 2,
-     "in_team_id": 4,
-     "in_pos": "DEF",
-     "diff": 1,
-     "guessed": false,
-     "gameweek": 14
     }
    ],
    "worst_transfers": [
@@ -11032,9 +11127,47 @@
      "diff": -1,
      "guessed": false,
      "gameweek": 16
+    },
+    {
+     "manager": "Stefano Babiolakis",
+     "out_name": "Cherki",
+     "out_club": "MCI",
+     "out_points": 0,
+     "out_team_id": 15,
+     "out_pos": "MID",
+     "in_name": "Palmer",
+     "in_club": "CHE",
+     "in_points": 6,
+     "in_team_id": 6,
+     "in_pos": "MID",
+     "diff": 6,
+     "guessed": false,
+     "gameweek": 17
     }
    ],
    "transfer_blocks": [
+    {
+     "block_start": 17,
+     "block_end": 20,
+     "swaps": [
+      {
+       "manager": "Stefano Babiolakis",
+       "out_name": "Cherki",
+       "out_club": "MCI",
+       "out_points": 0,
+       "out_team_id": 15,
+       "out_pos": "MID",
+       "in_name": "Palmer",
+       "in_club": "CHE",
+       "in_points": 6,
+       "in_team_id": 6,
+       "in_pos": "MID",
+       "diff": 6,
+       "guessed": false,
+       "gameweek": 17
+      }
+     ]
+    },
     {
      "block_start": 13,
      "block_end": 16,
@@ -13621,6 +13754,12 @@
     },
     {
      "gameweek": 17,
+     "name": "Martinez",
+     "club": "CHE",
+     "points": 3
+    },
+    {
+     "gameweek": 17,
      "name": "Pedro Porro",
      "club": "TOT",
      "points": 5
@@ -13654,6 +13793,12 @@
      "name": "Anthony",
      "club": "BRE",
      "points": 3
+    },
+    {
+     "gameweek": 17,
+     "name": "Thomas-Asante",
+     "club": "COV",
+     "points": 4
     },
     {
      "gameweek": 17,
@@ -17406,6 +17551,12 @@
      "name": "Mukiele",
      "club": "SUN",
      "points": 6
+    },
+    {
+     "gameweek": 17,
+     "name": "Acheampong",
+     "club": "CHE",
+     "points": 2
     },
     {
      "gameweek": 17,
@@ -26529,10 +26680,10 @@
    "longest_win_streak": 5,
    "longest_loss_streak": 2,
    "best_player": {
-    "gameweek": 9,
-    "name": "Van Hecke",
-    "club": "TOT",
-    "points": 15
+    "gameweek": 17,
+    "name": "Jo\u00e3o Pedro",
+    "club": "CHE",
+    "points": 17
    },
    "player_performances": [
     {
@@ -27626,6 +27777,12 @@
      "name": "M.Sangar\u00e9",
      "club": "BRE",
      "points": 1
+    },
+    {
+     "gameweek": 17,
+     "name": "Jo\u00e3o Pedro",
+     "club": "CHE",
+     "points": 17
     },
     {
      "gameweek": 17,
@@ -29138,9 +29295,9 @@
     {
      "gameweek": 17,
      "opponent": "Stefano Babiolakis",
-     "points": 17,
+     "points": 21,
      "against": 28,
-     "margin": -11,
+     "margin": -7,
      "result": "L"
     },
     {
@@ -29275,7 +29432,7 @@
    "current_fixture": {
     "gameweek": 17,
     "opponent": "Stefano Babiolakis",
-    "points": 17,
+    "points": 21,
     "against": 28,
     "started": true,
     "live": true
@@ -29426,19 +29583,19 @@
    ],
    "lowest_scores": [
     {
-     "gameweek": 17,
-     "opponent": "Stefano Babiolakis",
-     "points": 17,
-     "against": 28,
-     "margin": -11,
-     "result": "L"
-    },
-    {
      "gameweek": 11,
      "opponent": "Brad Hill",
      "points": 21,
      "against": 48,
      "margin": -27,
+     "result": "L"
+    },
+    {
+     "gameweek": 17,
+     "opponent": "Stefano Babiolakis",
+     "points": 21,
+     "against": 28,
+     "margin": -7,
      "result": "L"
     },
     {
@@ -30560,6 +30717,18 @@
      "name": "Barry",
      "club": "EVE",
      "points": 2
+    },
+    {
+     "gameweek": 17,
+     "name": "Welbeck",
+     "club": "CHE",
+     "points": 1
+    },
+    {
+     "gameweek": 17,
+     "name": "Ajayi",
+     "club": "HUL",
+     "points": 4
     }
    ],
    "most_beaten": {
@@ -33455,6 +33624,12 @@
     },
     {
      "gameweek": 17,
+     "name": "Thomas",
+     "club": "COV",
+     "points": 1
+    },
+    {
+     "gameweek": 17,
      "name": "Egan",
      "club": "HUL",
      "points": 8
@@ -33482,6 +33657,12 @@
      "name": "O.Dango",
      "club": "BRE",
      "points": 1
+    },
+    {
+     "gameweek": 17,
+     "name": "Rogers",
+     "club": "CHE",
+     "points": 5
     },
     {
      "gameweek": 17,
@@ -33549,6 +33730,22 @@
     },
     {
      "manager": "Roscoe Hill",
+     "out_name": "Willock",
+     "out_club": "NEW",
+     "out_points": 1,
+     "out_team_id": 17,
+     "out_pos": "MID",
+     "in_name": "Rogers",
+     "in_club": "CHE",
+     "in_points": 5,
+     "in_team_id": 6,
+     "in_pos": "MID",
+     "diff": 4,
+     "guessed": false,
+     "gameweek": 17
+    },
+    {
+     "manager": "Roscoe Hill",
      "out_name": "Eze",
      "out_club": "ARS",
      "out_points": 1,
@@ -33594,22 +33791,6 @@
      "diff": 2,
      "guessed": false,
      "gameweek": 16
-    },
-    {
-     "manager": "Roscoe Hill",
-     "out_name": "Mukiele",
-     "out_club": "SUN",
-     "out_points": 0,
-     "out_team_id": 20,
-     "out_pos": "DEF",
-     "in_name": "Mendy",
-     "in_club": "HUL",
-     "in_points": 1,
-     "in_team_id": 11,
-     "in_pos": "DEF",
-     "diff": 1,
-     "guessed": false,
-     "gameweek": 4
     }
    ],
    "worst_transfers": [
@@ -33628,6 +33809,22 @@
      "diff": -14,
      "guessed": false,
      "gameweek": 10
+    },
+    {
+     "manager": "Roscoe Hill",
+     "out_name": "De Cuyper",
+     "out_club": "BHA",
+     "out_points": 10,
+     "out_team_id": 5,
+     "out_pos": "DEF",
+     "in_name": "Thomas",
+     "in_club": "COV",
+     "in_points": 1,
+     "in_team_id": 7,
+     "in_pos": "DEF",
+     "diff": -9,
+     "guessed": false,
+     "gameweek": 17
     },
     {
      "manager": "Roscoe Hill",
@@ -33676,22 +33873,6 @@
      "diff": -5,
      "guessed": false,
      "gameweek": 7
-    },
-    {
-     "manager": "Roscoe Hill",
-     "out_name": "Palmer",
-     "out_club": "CHE",
-     "out_points": 7,
-     "out_team_id": 6,
-     "out_pos": "MID",
-     "in_name": "Stach",
-     "in_club": "LEE",
-     "in_points": 4,
-     "in_team_id": 13,
-     "in_pos": "MID",
-     "diff": -3,
-     "guessed": false,
-     "gameweek": 2
     }
    ],
    "qualifying_transfers": [
@@ -33998,9 +34179,79 @@
      "diff": 2,
      "guessed": false,
      "gameweek": 16
+    },
+    {
+     "manager": "Roscoe Hill",
+     "out_name": "De Cuyper",
+     "out_club": "BHA",
+     "out_points": 10,
+     "out_team_id": 5,
+     "out_pos": "DEF",
+     "in_name": "Thomas",
+     "in_club": "COV",
+     "in_points": 1,
+     "in_team_id": 7,
+     "in_pos": "DEF",
+     "diff": -9,
+     "guessed": false,
+     "gameweek": 17
+    },
+    {
+     "manager": "Roscoe Hill",
+     "out_name": "Willock",
+     "out_club": "NEW",
+     "out_points": 1,
+     "out_team_id": 17,
+     "out_pos": "MID",
+     "in_name": "Rogers",
+     "in_club": "CHE",
+     "in_points": 5,
+     "in_team_id": 6,
+     "in_pos": "MID",
+     "diff": 4,
+     "guessed": false,
+     "gameweek": 17
     }
    ],
    "transfer_blocks": [
+    {
+     "block_start": 17,
+     "block_end": 20,
+     "swaps": [
+      {
+       "manager": "Roscoe Hill",
+       "out_name": "De Cuyper",
+       "out_club": "BHA",
+       "out_points": 10,
+       "out_team_id": 5,
+       "out_pos": "DEF",
+       "in_name": "Thomas",
+       "in_club": "COV",
+       "in_points": 1,
+       "in_team_id": 7,
+       "in_pos": "DEF",
+       "diff": -9,
+       "guessed": false,
+       "gameweek": 17
+      },
+      {
+       "manager": "Roscoe Hill",
+       "out_name": "Willock",
+       "out_club": "NEW",
+       "out_points": 1,
+       "out_team_id": 17,
+       "out_pos": "MID",
+       "in_name": "Rogers",
+       "in_club": "CHE",
+       "in_points": 5,
+       "in_team_id": 6,
+       "in_pos": "MID",
+       "diff": 4,
+       "guessed": false,
+       "gameweek": 17
+      }
+     ]
+    },
     {
      "block_start": 13,
      "block_end": 16,
@@ -36813,6 +37064,12 @@
     },
     {
      "gameweek": 17,
+     "name": "Chavarria",
+     "club": "CHE",
+     "points": 2
+    },
+    {
+     "gameweek": 17,
      "name": "Minteh",
      "club": "BHA",
      "points": 1
@@ -36828,6 +37085,12 @@
      "name": "Barcola",
      "club": "LIV",
      "points": 0
+    },
+    {
+     "gameweek": 17,
+     "name": "Neto",
+     "club": "CHE",
+     "points": 2
     },
     {
      "gameweek": 17,
@@ -37408,6 +37671,22 @@
      "diff": -1,
      "guessed": false,
      "gameweek": 17
+    },
+    {
+     "manager": "Mark Stone",
+     "out_name": "Wieffer",
+     "out_club": "BHA",
+     "out_points": 0,
+     "out_team_id": 5,
+     "out_pos": "DEF",
+     "in_name": "Chavarria",
+     "in_club": "CHE",
+     "in_points": 2,
+     "in_team_id": 6,
+     "in_pos": "DEF",
+     "diff": 2,
+     "guessed": false,
+     "gameweek": 17
     }
    ],
    "transfer_blocks": [
@@ -37428,6 +37707,22 @@
        "in_team_id": 5,
        "in_pos": "MID",
        "diff": -1,
+       "guessed": false,
+       "gameweek": 17
+      },
+      {
+       "manager": "Mark Stone",
+       "out_name": "Wieffer",
+       "out_club": "BHA",
+       "out_points": 0,
+       "out_team_id": 5,
+       "out_pos": "DEF",
+       "in_name": "Chavarria",
+       "in_club": "CHE",
+       "in_points": 2,
+       "in_team_id": 6,
+       "in_pos": "DEF",
+       "diff": 2,
        "guessed": false,
        "gameweek": 17
       }
@@ -39386,6 +39681,13 @@
     "points": 17
    },
    {
+    "manager": "Matthew Lees",
+    "gameweek": 17,
+    "name": "Jo\u00e3o Pedro",
+    "club": "CHE",
+    "points": 17
+   },
+   {
     "manager": "Mark Stone",
     "gameweek": 4,
     "name": "Gro\u00df",
@@ -39418,13 +39720,6 @@
     "gameweek": 16,
     "name": "Gakpo",
     "club": "LIV",
-    "points": 15
-   },
-   {
-    "manager": "Nic Rubin",
-    "gameweek": 4,
-    "name": "Schade",
-    "club": "BRE",
     "points": 15
    }
   ],
@@ -39736,20 +40031,20 @@
     "gameweek": 10
    },
    {
-    "manager": "Mark Stone",
-    "out_name": "Cunha",
-    "out_club": "MUN",
+    "manager": "Roscoe Hill",
+    "out_name": "De Cuyper",
+    "out_club": "BHA",
     "out_points": 10,
-    "out_team_id": 16,
-    "out_pos": "MID",
-    "in_name": "Schade",
-    "in_club": "BRE",
+    "out_team_id": 5,
+    "out_pos": "DEF",
+    "in_name": "Thomas",
+    "in_club": "COV",
     "in_points": 1,
-    "in_team_id": 4,
-    "in_pos": "MID",
+    "in_team_id": 7,
+    "in_pos": "DEF",
     "diff": -9,
     "guessed": false,
-    "gameweek": 6
+    "gameweek": 17
    }
   ]
  },
@@ -40001,8 +40296,8 @@
     "avg_against": 39.2
    },
    {
-    "manager": "Stefano Babiolakis",
-    "avg_against": 39.9
+    "manager": "Nic Rubin",
+    "avg_against": 40.1
    }
   ],
   "unluckiest": [
@@ -40023,8 +40318,8 @@
     "avg_against": 41.1
    },
    {
-    "manager": "Nic Rubin",
-    "avg_against": 40.1
+    "manager": "Stefano Babiolakis",
+    "avg_against": 40.2
    }
   ],
   "average": 40.0
