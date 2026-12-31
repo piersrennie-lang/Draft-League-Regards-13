@@ -6,7 +6,7 @@
   "gameweek": 18,
   "next_gameweek": 19,
   "gw_fully_over": true,
-  "fetched_at": "2026-12-31T03:39:32Z",
+  "fetched_at": "2026-12-31T04:39:46Z",
   "transaction_mode": "waivers",
   "scoring": "h"
  },
@@ -114,7 +114,7 @@
    "home_name": "Matthew Lees",
    "away_name": "Brad Hill",
    "home_points": 31,
-   "away_points": 45,
+   "away_points": 43,
    "home_remaining": 0,
    "away_remaining": 0,
    "started": true,
@@ -1299,7 +1299,7 @@
      "club": "MUN",
      "team_id": 16,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p141746.png",
-     "points": 10
+     "points": 8
     },
     {
      "element": 52,
@@ -1338,7 +1338,7 @@
      "points": 0
     }
    ],
-   "effective_xi_points": 45,
+   "effective_xi_points": 43,
    "autosubs": [
     {
      "player_out": 8,
@@ -1365,7 +1365,7 @@
      "club": "MUN",
      "team_id": 16,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p141746.png",
-     "points": 10
+     "points": 8
     },
     {
      "element": 138,
@@ -1487,7 +1487,7 @@
      "points": 0
     }
    ],
-   "xi_points": 45,
+   "xi_points": 43,
    "bench_points": 6,
    "best_bench": {
     "element": 350,
@@ -2499,21 +2499,21 @@
    ],
    "bench": [
     {
-     "element": 564,
-     "name": "Scherpen",
-     "pos": "GKP",
-     "club": "IPS",
-     "team_id": 12,
-     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p240514.png",
-     "points": 0
-    },
-    {
      "element": 254,
      "name": "Robinson",
      "pos": "DEF",
      "club": "FUL",
      "team_id": 10,
      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p169528.png",
+     "points": 2
+    },
+    {
+     "element": 564,
+     "name": "Scherpen",
+     "pos": "GKP",
+     "club": "IPS",
+     "team_id": 12,
+     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p240514.png",
      "points": 0
     },
     {
@@ -2536,18 +2536,18 @@
     }
    ],
    "xi_points": 58,
-   "bench_points": 0,
+   "bench_points": 2,
    "best_bench": {
-    "element": 564,
-    "name": "Scherpen",
-    "pos": "GKP",
-    "club": "IPS",
-    "team_id": 12,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p240514.png",
-    "points": 0
+    "element": 254,
+    "name": "Robinson",
+    "pos": "DEF",
+    "club": "FUL",
+    "team_id": 10,
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p169528.png",
+    "points": 2
    },
    "blanks": 0,
-   "wasted": 0
+   "wasted": 1
   },
   "260926": {
    "effective_xi": [
@@ -2917,10 +2917,13 @@
    "release_points": 12,
    "tie": [],
    "next": "B.Fernandes",
-   "next_points": 10,
-   "next_tie": [],
-   "score": 45,
-   "cost_pct": 26.7,
+   "next_points": 8,
+   "next_tie": [
+    "B.Fernandes",
+    "Kostoulas"
+   ],
+   "score": 43,
+   "cost_pct": 27.9,
    "h2h": null
   },
   {
@@ -3104,22 +3107,6 @@
    "h2h": null
   },
   {
-   "league_entry": 254549,
-   "manager": "Brad Hill",
-   "team": "MAGA ERA",
-   "release": "Justin",
-   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p220627.png",
-   "release_club": "LEE",
-   "release_points": 12,
-   "tie": [],
-   "next": "B.Fernandes",
-   "next_points": 10,
-   "next_tie": [],
-   "score": 45,
-   "cost_pct": 26.7,
-   "h2h": null
-  },
-  {
    "league_entry": 259835,
    "manager": "Michael Lavarack",
    "team": "Average",
@@ -3182,6 +3169,25 @@
    "next_tie": [],
    "score": 58,
    "cost_pct": 27.6,
+   "h2h": null
+  },
+  {
+   "league_entry": 254549,
+   "manager": "Brad Hill",
+   "team": "MAGA ERA",
+   "release": "Justin",
+   "release_photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p220627.png",
+   "release_club": "LEE",
+   "release_points": 12,
+   "tie": [],
+   "next": "B.Fernandes",
+   "next_points": 8,
+   "next_tie": [
+    "B.Fernandes",
+    "Kostoulas"
+   ],
+   "score": 43,
+   "cost_pct": 27.9,
    "h2h": null
   },
   {
@@ -3371,11 +3377,11 @@
    "w": 11,
    "d": 0,
    "l": 7,
-   "for": 841,
+   "for": 839,
    "against": 737,
    "played": 18,
    "points": 33,
-   "diff": 104,
+   "diff": 102,
    "history": [
     {
      "event": 1,
@@ -3498,7 +3504,7 @@
     },
     {
      "event": 18,
-     "pts": 45,
+     "pts": 43,
      "against": 31,
      "opp": 255427,
      "result": "W"
@@ -3949,10 +3955,10 @@
    "d": 0,
    "l": 9,
    "for": 763,
-   "against": 726,
+   "against": 724,
    "played": 18,
    "points": 27,
-   "diff": 37,
+   "diff": 39,
    "history": [
     {
      "event": 1,
@@ -4077,7 +4083,7 @@
     {
      "event": 18,
      "pts": 31,
-     "against": 45,
+     "against": 43,
      "opp": 254549,
      "result": "L"
     }
@@ -5593,7 +5599,7 @@
    },
    {
     "manager": "Brad Hill",
-    "points": 41,
+    "points": 39,
     "transfer_points": -4
    }
   ],
@@ -5669,14 +5675,14 @@
      "transfer_points": 10
     },
     {
-     "manager": "Brad Hill",
-     "points": 74,
-     "transfer_points": -4
-    },
-    {
      "manager": "Mattato Alcock",
      "points": 72,
      "transfer_points": 3
+    },
+    {
+     "manager": "Brad Hill",
+     "points": 72,
+     "transfer_points": -4
     },
     {
      "manager": "Piers Rennie",
@@ -5688,7 +5694,7 @@
   "season": [
    {
     "manager": "Brad Hill",
-    "points": 880,
+    "points": 878,
     "transfer_points": 39
    },
    {
@@ -20452,9 +20458,9 @@
     {
      "gameweek": 18,
      "opponent": "Matthew Lees",
-     "points": 45,
+     "points": 43,
      "against": 31,
-     "margin": 14,
+     "margin": 12,
      "result": "W"
     },
     {
@@ -20597,7 +20603,7 @@
    "current_fixture": {
     "gameweek": 18,
     "opponent": "Matthew Lees",
-    "points": 45,
+    "points": 43,
     "against": 31,
     "started": true,
     "live": false
@@ -21955,7 +21961,7 @@
      "gameweek": 18,
      "name": "B.Fernandes",
      "club": "MUN",
-     "points": 10
+     "points": 8
     },
     {
      "gameweek": 18,
@@ -27903,8 +27909,8 @@
      "gameweek": 18,
      "opponent": "Brad Hill",
      "points": 31,
-     "against": 45,
-     "margin": -14,
+     "against": 43,
+     "margin": -12,
      "result": "L"
     },
     {
@@ -28048,7 +28054,7 @@
     "gameweek": 18,
     "opponent": "Brad Hill",
     "points": 31,
-    "against": 45,
+    "against": 43,
     "started": true,
     "live": false
    },
@@ -28229,8 +28235,8 @@
      "gameweek": 18,
      "opponent": "Brad Hill",
      "points": 31,
-     "against": 45,
-     "margin": -14,
+     "against": 43,
+     "margin": -12,
      "result": "L"
     }
    ],
@@ -42518,7 +42524,7 @@
      {
       "rank": 1,
       "manager": "Brad Hill",
-      "value": 841,
+      "value": 839,
       "amount": 10
      }
     ]
@@ -42530,7 +42536,7 @@
      {
       "rank": 1,
       "manager": "Brad Hill",
-      "value": 880,
+      "value": 878,
       "amount": 10
      }
     ]
@@ -42730,7 +42736,7 @@
    },
    {
     "manager": "Matthew Lees",
-    "avg_against": 40.3
+    "avg_against": 40.2
    },
    {
     "manager": "Stefano Babiolakis",
